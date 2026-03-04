@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roamly India — Trip Database</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --saffron: #FF6B00; --saffron-light: #FF8C3A; --saffron-dim: rgba(255,107,0,0.1);
+  --green: #138808; --green-light: #1aac0a; --green-dim: rgba(19,136,8,0.1);
+  --navy: #0f1f3d; --cream: #FFF8F0; --warm: #FEF0E0; --sand: #F5DEC8;
+  --border: #EDD9C5; --muted: #7a6555; --dark: #1a0f05; --white: #ffffff; --gold: #D4860A;
+  --font-display: 'Cormorant Garamond', serif; --font-body: 'Plus Jakarta Sans', sans-serif;
+  --shadow: 0 4px 20px rgba(26,15,5,0.08); --shadow-lg: 0 12px 40px rgba(26,15,5,0.14);
+}
+body { background: var(--cream); color: var(--dark); font-family: var(--font-body); font-size: 15px; line-height: 1.6; }
+
+/* ── HEADER ── */
+header {
+  background: rgba(255,248,240,0.96); backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border); padding: 1.1rem 2.5rem;
+  display: flex; align-items: center; justify-content: space-between;
+  position: sticky; top: 0; z-index: 100;
+}
+.logo { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--navy); }
+.logo .india { color: var(--saffron); } .logo .dot { color: var(--green); }
+.header-badge { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: var(--green-dim); color: var(--green); border: 1px solid rgba(19,136,8,0.25); padding: 0.35rem 0.9rem; border-radius: 20px; }
+
+/* ── MAIN ── */
+main { max-width: 1100px; margin: 0 auto; padding: 2.5rem 1.5rem 5rem; }
+
+/* ── STATS BAR ── */
+.stats-bar { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; margin-bottom: 2rem; }
+.stat-card { background: var(--white); border: 1px solid var(--border); border-radius: 18px; padding: 1.2rem 1.4rem; box-shadow: var(--shadow); }
+.stat-label { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.3rem; }
+.stat-val { font-family: var(--font-display); font-size: 1.8rem; font-weight: 700; color: var(--saffron); }
+.stat-sub { font-size: 0.72rem; color: var(--muted); margin-top: 0.1rem; }
+
+/* ── TOOLBAR ── */
+.toolbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+.toolbar-title { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; }
+.toolbar-right { display: flex; gap: 0.7rem; align-items: center; flex-wrap: wrap; }
+.filter-select {
+  font-family: var(--font-body); font-size: 0.83rem; font-weight: 600;
+  padding: 0.5rem 1rem; border-radius: 10px; border: 1.5px solid var(--border);
+  background: var(--white); color: var(--dark); outline: none; cursor: pointer; appearance: none;
+}
+.filter-select:focus { border-color: var(--saffron); }
+.search-input {
+  font-family: var(--font-body); font-size: 0.83rem; font-weight: 500;
+  padding: 0.5rem 1rem; border-radius: 10px; border: 1.5px solid var(--border);
+  background: var(--white); color: var(--dark); outline: none; width: 200px;
+}
+.search-input:focus { border-color: var(--saffron); }
+.btn-export {
+  font-family: var(--font-body); font-size: 0.83rem; font-weight: 700;
+  padding: 0.5rem 1.1rem; border-radius: 10px;
+  background: linear-gradient(135deg, var(--green), var(--green-light));
+  color: white; border: none; cursor: pointer; transition: all 0.2s;
+  box-shadow: 0 3px 10px rgba(19,136,8,0.25);
+}
+.btn-export:hover { transform: translateY(-1px); box-shadow: 0 5px 16px rgba(19,136,8,0.35); }
+.btn-clear {
+  font-family: var(--font-body); font-size: 0.83rem; font-weight: 700;
+  padding: 0.5rem 1.1rem; border-radius: 10px;
+  background: transparent; color: #c44; border: 1.5px solid #e55;
+  cursor: pointer; transition: all 0.2s;
+}
+.btn-clear:hover { background: #fee; }
+
+/* ── TABLE ── */
+.table-wrap { background: var(--white); border: 1px solid var(--border); border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-lg); }
+table { width: 100%; border-collapse: collapse; }
+thead { background: var(--warm); }
+th { padding: 0.85rem 1.1rem; text-align: left; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--border); cursor: pointer; user-select: none; white-space: nowrap; }
+th:hover { color: var(--saffron); }
+th.sort-asc::after { content: ' ↑'; }
+th.sort-desc::after { content: ' ↓'; }
+td { padding: 0.9rem 1.1rem; border-bottom: 1px solid var(--border); font-size: 0.85rem; vertical-align: middle; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: var(--cream); }
+.dest-cell { font-family: var(--font-display); font-size: 0.97rem; font-weight: 700; }
+.dest-state { display: block; font-family: var(--font-body); font-size: 0.72rem; color: var(--muted); font-weight: 500; }
+.badge { display: inline-flex; align-items: center; font-size: 0.72rem; font-weight: 700; padding: 0.22rem 0.6rem; border-radius: 7px; white-space: nowrap; }
+.badge-saffron { background: var(--saffron-dim); color: var(--saffron); border: 1px solid rgba(255,107,0,0.2); }
+.badge-green { background: var(--green-dim); color: var(--green); border: 1px solid rgba(19,136,8,0.2); }
+.badge-gold { background: rgba(212,134,10,0.1); color: var(--gold); border: 1px solid rgba(212,134,10,0.2); }
+.badge-navy { background: rgba(15,31,61,0.07); color: var(--navy); border: 1px solid rgba(15,31,61,0.15); }
+.amount { font-family: var(--font-display); font-weight: 700; font-size: 0.95rem; color: var(--saffron); }
+.date-cell { color: var(--muted); font-size: 0.78rem; }
+.action-btn {
+  font-size: 0.75rem; font-weight: 700; padding: 0.28rem 0.7rem;
+  border-radius: 7px; border: 1.5px solid var(--border);
+  background: var(--cream); color: var(--dark); cursor: pointer;
+  transition: all 0.2s; margin-right: 0.4rem;
+}
+.action-btn:hover { background: var(--saffron); border-color: var(--saffron); color: white; }
+.action-btn.del:hover { background: #c44; border-color: #c44; color: white; }
+
+/* ── DETAIL PANEL ── */
+.detail-overlay { display: none; position: fixed; inset: 0; background: rgba(26,15,5,0.4); z-index: 200; backdrop-filter: blur(4px); }
+.detail-overlay.open { display: flex; align-items: center; justify-content: center; padding: 1.5rem; }
+.detail-box {
+  background: var(--white); border-radius: 24px; max-width: 700px; width: 100%;
+  max-height: 85vh; overflow-y: auto; box-shadow: var(--shadow-lg);
+  animation: slideUp 0.3s ease;
+}
+@keyframes slideUp { from { transform: translateY(40px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+.detail-header { padding: 1.5rem 2rem; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: flex-start; }
+.detail-dest { font-family: var(--font-display); font-size: 1.8rem; font-weight: 700; }
+.detail-dest em { color: var(--saffron); font-style: italic; }
+.detail-close { background: var(--warm); border: none; border-radius: 50%; width: 38px; height: 38px; cursor: pointer; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; transition: all 0.2s; flex-shrink: 0; }
+.detail-close:hover { background: var(--saffron); color: white; }
+.detail-body { padding: 1.5rem 2rem; }
+.detail-section { margin-bottom: 1.5rem; }
+.detail-section-title { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.8rem; border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; }
+.meta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+.meta-item { background: var(--cream); border-radius: 12px; padding: 0.8rem 1rem; }
+.meta-key { font-size: 0.7rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.07em; }
+.meta-val { font-weight: 700; font-size: 0.92rem; margin-top: 0.15rem; }
+.bb-row { display: flex; justify-content: space-between; align-items: center; padding: 0.55rem 0; border-bottom: 1px solid var(--border); font-size: 0.85rem; }
+.bb-row:last-child { border-bottom: none; font-weight: 800; border-top: 2px solid var(--saffron); padding-top: 0.7rem; margin-top: 0.2rem; }
+.day-row { background: var(--cream); border-radius: 10px; padding: 0.8rem 1rem; margin-bottom: 0.6rem; }
+.day-row-title { font-family: var(--font-display); font-weight: 700; font-size: 0.92rem; }
+.day-row-slots { font-size: 0.78rem; color: var(--muted); margin-top: 0.2rem; }
+
+/* ── EMPTY & LOADING ── */
+.empty-state { text-align: center; padding: 5rem 2rem; }
+.empty-icon { font-size: 4rem; display: block; margin-bottom: 1rem; }
+.empty-title { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem; }
+.empty-desc { color: var(--muted); font-size: 0.9rem; }
+
+/* Toast */
+.toast { position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%) translateY(100px); background: var(--dark); color: white; font-size: 0.87rem; font-weight: 600; padding: 0.75rem 1.5rem; border-radius: 30px; z-index: 9999; transition: transform 0.4s ease; white-space: nowrap; box-shadow: 0 8px 24px rgba(0,0,0,0.25); }
+.toast.show { transform: translateX(-50%) translateY(0); }
+
+.loading-wrap { text-align: center; padding: 3rem; color: var(--muted); }
+
+@media (max-width: 768px) {
+  .stats-bar { grid-template-columns: repeat(2, 1fr); }
+  .stat-card:last-child { grid-column: span 2; }
+  header { padding: 0.9rem 1.2rem; }
+  main { padding: 1.5rem 1rem 4rem; }
+  .detail-box { max-height: 90vh; }
+  .meta-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="toast" id="toast"></div>
+
+<!-- Detail Overlay -->
+<div class="detail-overlay" id="detailOverlay" onclick="closeDetail(event)">
+  <div class="detail-box" id="detailBox"></div>
+</div>
+
+<header>
+  <div class="logo">Roamly<span class="india">India</span><span class="dot">.</span></div>
+  <div class="header-badge">🗃️ Trip Database</div>
+</header>
+
+<main>
+  <!-- Stats -->
+  <div class="stats-bar" id="statsBar">
+    <div class="stat-card"><div class="stat-label">Total Trips</div><div class="stat-val" id="sTotal">—</div><div class="stat-sub">All planned trips</div></div>
+    <div class="stat-card"><div class="stat-label">Destinations</div><div class="stat-val" id="sDest">—</div><div class="stat-sub">Unique places</div></div>
+    <div class="stat-card"><div class="stat-label">Total Days</div><div class="stat-val" id="sDays">—</div><div class="stat-sub">Planned travel</div></div>
+    <div class="stat-card"><div class="stat-label">Total Budget</div><div class="stat-val" id="sBudget">—</div><div class="stat-sub">Combined INR</div></div>
+    <div class="stat-card"><div class="stat-label">Avg Budget</div><div class="stat-val" id="sAvg">—</div><div class="stat-sub">Per trip avg</div></div>
+  </div>
+
+  <!-- Toolbar -->
+  <div class="toolbar">
+    <div class="toolbar-title">🗓️ All Trip Plans</div>
+    <div class="toolbar-right">
+      <input class="search-input" type="text" id="searchInput" placeholder="🔍 Search destination…" oninput="renderTable()">
+      <select class="filter-select" id="filterStyle" onchange="renderTable()">
+        <option value="">All Styles</option>
+        <option value="budget">Budget</option>
+        <option value="balanced">Balanced</option>
+        <option value="comfort">Comfort</option>
+        <option value="luxury">Luxury</option>
+        <option value="adventure">Adventure</option>
+      </select>
+      <select class="filter-select" id="filterSeason" onchange="renderTable()">
+        <option value="">All Seasons</option>
+        <option value="winter">Winter</option>
+        <option value="summer">Summer</option>
+        <option value="monsoon">Monsoon</option>
+      </select>
+      <button class="btn-export" onclick="exportCSV()">⬇️ Export CSV</button>
+      <button class="btn-clear" onclick="clearAll()">🗑️ Clear All</button>
+    </div>
+  </div>
+
+  <!-- Table -->
+  <div class="table-wrap" id="tableWrap">
+    <div class="loading-wrap">⏳ Loading trips…</div>
+  </div>
+</main>
+
+<script>
+let db = [];
+let sortCol = 'savedAt', sortDir = -1;
+
+const fmt = n => '₹' + parseInt(n).toLocaleString('en-IN');
+function showToast(msg, dur=3000) {
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), dur);
+}
+
+// Load data
+(async function load() {
+  try {
+    if (window.storage) {
+      const result = await window.storage.get('roamly-trips');
+      if (result && result.value) db = JSON.parse(result.value);
+    } else {
+      const saved = sessionStorage.getItem('roamly-trips');
+      if (saved) db = JSON.parse(saved);
+    }
+  } catch(e) { db = []; }
+  updateStats();
+  renderTable();
+})();
+
+async function saveDB() {
+  const val = JSON.stringify(db);
+  try {
+    if (window.storage) await window.storage.set('roamly-trips', val);
+    else sessionStorage.setItem('roamly-trips', val);
+  } catch(e) {}
+}
+
+function updateStats() {
+  const total = db.length;
+  const dests = new Set(db.map(t => (t.destination || '').split(',')[0].trim())).size;
+  const totalDays = db.reduce((s, t) => s + parseInt(t.days || 0), 0);
+  const totalBudget = db.reduce((s, t) => s + parseInt(t.budget || 0), 0);
+  const avgBudget = total > 0 ? Math.round(totalBudget / total) : 0;
+  document.getElementById('sTotal').textContent = total;
+  document.getElementById('sDest').textContent = dests;
+  document.getElementById('sDays').textContent = totalDays;
+  document.getElementById('sBudget').textContent = total > 0 ? fmt(totalBudget) : '—';
+  document.getElementById('sAvg').textContent = total > 0 ? fmt(avgBudget) : '—';
+}
+
+function getFiltered() {
+  const q = document.getElementById('searchInput').value.toLowerCase();
+  const styleF = document.getElementById('filterStyle').value;
+  const seasonF = document.getElementById('filterSeason').value;
+  return db.filter(t => {
+    const dest = (t.destination || '').toLowerCase();
+    if (q && !dest.includes(q)) return false;
+    if (styleF && t.style !== styleF) return false;
+    if (seasonF && t.season !== seasonF) return false;
+    return true;
+  }).sort((a, b) => {
+    let av = a[sortCol], bv = b[sortCol];
+    if (sortCol === 'budget' || sortCol === 'days') { av = parseInt(av); bv = parseInt(bv); }
+    if (av < bv) return sortDir;
+    if (av > bv) return -sortDir;
+    return 0;
+  });
+}
+
+function setSort(col) {
+  if (sortCol === col) sortDir *= -1;
+  else { sortCol = col; sortDir = -1; }
+  document.querySelectorAll('th[data-sort]').forEach(th => { th.className = ''; });
+  const th = document.querySelector(`th[data-sort="${col}"]`);
+  if (th) th.className = sortDir === -1 ? 'sort-desc' : 'sort-asc';
+  renderTable();
+}
+
+const styleEmoji = { budget: '🏕️', balanced: '🏨', comfort: '⭐', luxury: '💎', adventure: '🎒' };
+const seasonEmoji = { winter: '❄️', summer: '☀️', monsoon: '🌧️' };
+const travellerLabel = { 1: 'Solo', 2: 'Couple', 4: 'Family', 6: 'Group' };
+
+function renderTable() {
+  const rows = getFiltered();
+  const wrap = document.getElementById('tableWrap');
+  if (rows.length === 0) {
+    wrap.innerHTML = `<div class="empty-state"><span class="empty-icon">${db.length === 0 ? '🗺️' : '🔍'}</span><div class="empty-title">${db.length === 0 ? 'No trips saved yet' : 'No results found'}</div><div class="empty-desc">${db.length === 0 ? 'Generate a trip in Roamly India and it will appear here automatically.' : 'Try adjusting your search or filters.'}</div></div>`;
+    return;
+  }
+  wrap.innerHTML = `<table>
+    <thead>
+      <tr>
+        <th data-sort="destination" onclick="setSort('destination')">Destination</th>
+        <th data-sort="days" onclick="setSort('days')">Days</th>
+        <th data-sort="budget" onclick="setSort('budget')">Budget</th>
+        <th data-sort="travellers" onclick="setSort('travellers')">Travellers</th>
+        <th data-sort="style" onclick="setSort('style')">Style</th>
+        <th data-sort="season" onclick="setSort('season')">Season</th>
+        <th data-sort="savedAt" onclick="setSort('savedAt')">Saved On</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      ${rows.map(t => {
+        const parts = (t.destination || 'Unknown').split(',');
+        const city = parts[0] || '';
+        const state = parts.slice(1).join(',').trim();
+        const date = new Date(t.savedAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+        const travLabel = travellerLabel[t.travellers] || t.travellers + ' pax';
+        return `<tr>
+          <td><div class="dest-cell">${city}<span class="dest-state">${state || 'India'}</span></div></td>
+          <td><span class="badge badge-saffron">📅 ${t.days}d</span></td>
+          <td><span class="amount">${fmt(t.budget)}</span></td>
+          <td><span class="badge badge-navy">👥 ${travLabel}</span></td>
+          <td><span class="badge badge-green">${styleEmoji[t.style]||'✦'} ${t.style}</span></td>
+          <td><span class="badge badge-gold">${seasonEmoji[t.season]||'🌏'} ${t.season}</span></td>
+          <td class="date-cell">${date}</td>
+          <td>
+            <button class="action-btn" onclick="viewTrip(${t.id})">👁️ View</button>
+            <button class="action-btn del" onclick="deleteTrip(${t.id})">🗑️</button>
+          </td>
+        </tr>`;
+      }).join('')}
+    </tbody>
+  </table>`;
+  document.querySelectorAll('th[data-sort]').forEach(th => { th.className = ''; });
+  const activeTh = document.querySelector(`th[data-sort="${sortCol}"]`);
+  if (activeTh) activeTh.className = sortDir === -1 ? 'sort-desc' : 'sort-asc';
+}
+
+function viewTrip(id) {
+  const t = db.find(x => x.id === id);
+  if (!t) return;
+  const plan = t.plan || {};
+  const bb = plan.budget_breakdown || {};
+  const total = Object.values(bb).reduce((a, b) => a + b, 0);
+  const date = new Date(t.savedAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+  const bbLabels = { accommodation: '🏨 Accommodation', food: '🍛 Food & Dining', transport: '🚂 Transport', activities: '🎭 Activities', shopping: '🛍️ Shopping', misc: '🪔 Misc / Tips' };
+
+  const box = document.getElementById('detailBox');
+  box.innerHTML = `
+    <div class="detail-header">
+      <div>
+        <div class="detail-dest"><em>${t.destination || 'Trip Plan'}</em></div>
+        <div style="font-size:0.83rem;color:var(--muted);margin-top:0.3rem;">Saved on ${date}</div>
+      </div>
+      <button class="detail-close" onclick="closeDetail()">✕</button>
+    </div>
+    <div class="detail-body">
+      ${plan.summary ? `<div style="background:linear-gradient(135deg,rgba(255,107,0,0.07),rgba(19,136,8,0.07));border:1px solid rgba(255,107,0,0.15);border-radius:12px;padding:1rem 1.2rem;font-size:0.88rem;color:var(--dark);line-height:1.6;margin-bottom:1.5rem;">"${plan.summary}"</div>` : ''}
+
+      <div class="detail-section">
+        <div class="detail-section-title">Trip Details</div>
+        <div class="meta-grid">
+          <div class="meta-item"><div class="meta-key">Duration</div><div class="meta-val">📅 ${t.days} Days</div></div>
+          <div class="meta-item"><div class="meta-key">Budget</div><div class="meta-val" style="color:var(--saffron)">${fmt(t.budget)}</div></div>
+          <div class="meta-item"><div class="meta-key">Travellers</div><div class="meta-val">👥 ${t.travellers} ${parseInt(t.travellers)===1?'person':'people'}</div></div>
+          <div class="meta-item"><div class="meta-key">Style</div><div class="meta-val">${styleEmoji[t.style]||'✦'} ${t.style}</div></div>
+          <div class="meta-item"><div class="meta-key">Season</div><div class="meta-val">${seasonEmoji[t.season]||'🌏'} ${t.season}</div></div>
+          <div class="meta-item"><div class="meta-key">Est. Spend</div><div class="meta-val" style="color:var(--green)">${total > 0 ? fmt(total) : 'N/A'}</div></div>
+        </div>
+      </div>
+
+      ${Object.keys(bb).length > 0 ? `
+      <div class="detail-section">
+        <div class="detail-section-title">Budget Breakdown</div>
+        <div style="background:var(--cream);border-radius:14px;padding:1rem 1.2rem;">
+          ${Object.entries(bb).map(([k, v]) => `<div class="bb-row"><span>${bbLabels[k]||k}</span><span style="font-weight:700;color:var(--saffron)">${fmt(v)}</span></div>`).join('')}
+          <div class="bb-row"><span>Total Estimated</span><span style="font-family:var(--font-display);font-size:1.1rem;font-weight:800">${fmt(total)}</span></div>
+        </div>
+      </div>` : ''}
+
+      ${(plan.days || []).length > 0 ? `
+      <div class="detail-section">
+        <div class="detail-section-title">Itinerary Overview (${plan.days.length} Days)</div>
+        ${plan.days.map(d => `
+          <div class="day-row">
+            <div class="day-row-title">Day ${d.day}: ${d.title}</div>
+            <div class="day-row-slots">${d.subtitle} · ${(d.slots||[]).length} activities</div>
+          </div>`).join('')}
+      </div>` : ''}
+
+      ${(plan.places || []).length > 0 ? `
+      <div class="detail-section">
+        <div class="detail-section-title">Top Places (${plan.places.length})</div>
+        <div style="display:flex;flex-wrap:wrap;gap:0.45rem;">
+          ${plan.places.map(p => `<span style="background:var(--saffron-dim);color:var(--saffron);border:1px solid rgba(255,107,0,0.2);font-size:0.75rem;font-weight:700;padding:0.22rem 0.7rem;border-radius:8px;">${p.emoji||'📍'} ${p.name}</span>`).join('')}
+        </div>
+      </div>` : ''}
+
+      ${plan.tips ? `<div style="background:linear-gradient(135deg,rgba(255,107,0,0.06),rgba(19,136,8,0.06));border:1px solid rgba(255,107,0,0.18);border-radius:12px;padding:1rem 1.2rem;font-size:0.84rem;line-height:1.6;"><strong style="color:var(--saffron);">💡 Local Tips:</strong><br>${plan.tips}</div>` : ''}
+    </div>`;
+  document.getElementById('detailOverlay').classList.add('open');
+}
+
+function closeDetail(e) {
+  if (!e || e.target === document.getElementById('detailOverlay')) {
+    document.getElementById('detailOverlay').classList.remove('open');
+  }
+}
+
+async function deleteTrip(id) {
+  if (!confirm('Delete this trip?')) return;
+  db = db.filter(t => t.id !== id);
+  await saveDB();
+  updateStats();
+  renderTable();
+  showToast('🗑️ Trip deleted.');
+}
+
+async function clearAll() {
+  if (!confirm('Delete ALL trips? This cannot be undone.')) return;
+  db = [];
+  await saveDB();
+  updateStats();
+  renderTable();
+  showToast('🗑️ All trips cleared.');
+}
+
+function exportCSV() {
+  if (db.length === 0) { showToast('⚠️ No trips to export.'); return; }
+  const rows = [['ID','Destination','Days','Budget (₹)','Travellers','Style','Season','Saved At','Summary','Places Count','Food Count']];
+  db.forEach(t => {
+    const plan = t.plan || {};
+    rows.push([
+      t.id,
+      t.destination || '',
+      t.days,
+      t.budget,
+      t.travellers,
+      t.style,
+      t.season,
+      new Date(t.savedAt).toLocaleString('en-IN'),
+      (t.summary || plan.summary || '').replace(/,/g, ';'),
+      (plan.places || []).length,
+      (plan.food_picks || []).length
+    ]);
+  });
+  const csv = rows.map(r => r.map(v => `"${v}"`).join(',')).join('\n');
+  const blob = new Blob([csv], { type: 'text/csv' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a'); a.href = url; a.download = 'roamly_trips.csv'; a.click();
+  URL.revokeObjectURL(url);
+  showToast('✅ Exported roamly_trips.csv!');
+}
+</script>
+</body>
+</html>

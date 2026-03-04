@@ -1,0 +1,5239 @@
+[
+  {
+    "id": "taj-mahal",
+    "name": "Taj Mahal",
+    "state": "Uttar Pradesh",
+    "district": "Agra",
+    "category": "Heritage",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "One of the Seven Wonders of the World, this ivory-white marble mausoleum was built by Mughal emperor Shah Jahan in memory of his wife Mumtaz Mahal.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 100,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1200px-Taj_Mahal_%28Edited%29.jpeg",
+    "timings": "Sunrise to Sunset (Closed Friday)",
+    "entryFee": "₹250 (Indian), ₹1300 (Foreign)"
+  },
+  {
+    "id": "agra-fort",
+    "name": "Agra Fort",
+    "state": "Uttar Pradesh",
+    "district": "Agra",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "A UNESCO World Heritage Site, Agra Fort is a massive red sandstone fort that served as the main residence of the Mughal emperors.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 88,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Agra_Fort_20130528_150415.jpg/1200px-Agra_Fort_20130528_150415.jpg",
+    "timings": "6:00 AM – 6:00 PM",
+    "entryFee": "₹40 (Indian), ₹550 (Foreign)"
+  },
+  {
+    "id": "varanasi-ghats",
+    "name": "Varanasi Ghats",
+    "state": "Uttar Pradesh",
+    "district": "Varanasi",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "The sacred ghats of Varanasi on the banks of the Ganges are among the most important pilgrimage sites in Hinduism. The evening Ganga Aarti is breathtaking.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 95,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Varanasi_ghats.jpg/1200px-Varanasi_ghats.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "mathura-vrindavan",
+    "name": "Mathura & Vrindavan",
+    "state": "Uttar Pradesh",
+    "district": "Mathura",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Birthplace of Lord Krishna, Mathura and neighbouring Vrindavan are among the holiest places for Hindus, filled with colourful temples and festivals.",
+    "bestVisitTime": "August to March",
+    "popularityScore": 85,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Prem_Mandir_Vrindavan.jpg/1200px-Prem_Mandir_Vrindavan.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "jaipur-amber-fort",
+    "name": "Amber Fort",
+    "state": "Rajasthan",
+    "district": "Jaipur",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "Perched atop a hill overlooking Maota Lake, Amber Fort is a stunning blend of Rajput and Mughal architecture with ornate mirror work and frescoes.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 92,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Amer_Fort_Jaipur_Rajasthan_India.jpg/1200px-Amer_Fort_Jaipur_Rajasthan_India.jpg",
+    "timings": "8:00 AM – 6:00 PM",
+    "entryFee": "₹100 (Indian), ₹500 (Foreign)"
+  },
+  {
+    "id": "jaipur-city-palace",
+    "name": "City Palace Jaipur",
+    "state": "Rajasthan",
+    "district": "Jaipur",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Shopping"
+    ],
+    "description": "A magnificent royal complex that blends Rajput and Mughal architectural styles, housing museums, courtyards, and the royal family's residence.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 87,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/City_palace_Jaipur.jpg/1200px-City_palace_Jaipur.jpg",
+    "timings": "9:30 AM – 5:00 PM",
+    "entryFee": "₹200 (Indian), ₹700 (Foreign)"
+  },
+  {
+    "id": "jaisalmer-fort",
+    "name": "Jaisalmer Fort",
+    "state": "Rajasthan",
+    "district": "Jaisalmer",
+    "category": "Heritage",
+    "interests": [
+      "Adventure",
+      "Fun & Entertainment"
+    ],
+    "description": "Known as the 'Golden Fort', this UNESCO Heritage Site rises from the Thar Desert and is one of the few living forts in the world.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 90,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Jaisalmer_fort01.jpg/1200px-Jaisalmer_fort01.jpg",
+    "timings": "8:00 AM – 6:00 PM",
+    "entryFee": "₹150 (Indian), ₹500 (Foreign)"
+  },
+  {
+    "id": "udaipur-lake-pichola",
+    "name": "Lake Pichola",
+    "state": "Rajasthan",
+    "district": "Udaipur",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "An artificial freshwater lake created in 1362, Lake Pichola offers stunning views of the City Palace, Jag Mandir, and the Lake Palace Hotel.",
+    "bestVisitTime": "August to March",
+    "popularityScore": 88,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Udaipur_-_Lake_Pichola_and_City_Palace.jpg/1200px-Udaipur_-_Lake_Pichola_and_City_Palace.jpg",
+    "timings": "All day",
+    "entryFee": "Free (Boat ride ₹400)"
+  },
+  {
+    "id": "goa-baga-beach",
+    "name": "Baga Beach",
+    "state": "Goa",
+    "district": "North Goa",
+    "category": "Beach",
+    "interests": [
+      "Adventure",
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "One of Goa's most vibrant beaches, famous for water sports, beach shacks, nightlife, and the famous Saturday Night Market.",
+    "bestVisitTime": "November to February",
+    "popularityScore": 91,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/20190109_Baga_beach_Goa_0997.jpg/1200px-20190109_Baga_beach_Goa_0997.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "goa-dudhsagar-falls",
+    "name": "Dudhsagar Falls",
+    "state": "Goa",
+    "district": "South Goa",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "One of India's tallest and most beautiful waterfalls, 'Sea of Milk' cascades from 310 meters amidst dense jungle and a railway viaduct.",
+    "bestVisitTime": "June to December",
+    "popularityScore": 85,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Dudhsagar_Falls_Wide_view.jpg/800px-Dudhsagar_Falls_Wide_view.jpg",
+    "timings": "9:00 AM – 5:00 PM",
+    "entryFee": "₹400 (Jeep safari)"
+  },
+  {
+    "id": "kerala-alleppey-backwaters",
+    "name": "Alleppey Backwaters",
+    "state": "Kerala",
+    "district": "Alappuzha",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Known as the 'Venice of the East', Alleppey's backwaters offer houseboat cruises through tranquil canals lined with coconut palms.",
+    "bestVisitTime": "September to March",
+    "popularityScore": 94,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Alleppey_backwaters.jpg/1200px-Alleppey_backwaters.jpg",
+    "timings": "All day (Houseboats overnight)",
+    "entryFee": "₹6000+ (Houseboat)"
+  },
+  {
+    "id": "kerala-munnar",
+    "name": "Munnar Tea Gardens",
+    "state": "Kerala",
+    "district": "Munnar",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Munnar is famous for its sprawling tea estates, mist-covered mountains, and the rare Neelakurinji flowers that bloom once in 12 years.",
+    "bestVisitTime": "September to March",
+    "popularityScore": 92,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Munnar_Tea.JPG/1200px-Munnar_Tea.JPG",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "munnar-eravikulam",
+    "name": "Eravikulam National Park",
+    "state": "Kerala",
+    "district": "Munnar",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Home to the endangered Nilgiri Tahr, this national park features rolling grasslands, misty peaks and stunning Rajamalai views.",
+    "bestVisitTime": "October to April",
+    "popularityScore": 82,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Eravikulam_NP_Nilgiri_Tahr.jpg/1200px-Eravikulam_NP_Nilgiri_Tahr.jpg",
+    "timings": "7:30 AM – 4:00 PM",
+    "entryFee": "₹115 (Indian)"
+  },
+  {
+    "id": "delhi-india-gate",
+    "name": "India Gate",
+    "state": "Delhi",
+    "district": "New Delhi",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "A war memorial dedicated to the Indian soldiers who died in WWI, India Gate is surrounded by lush gardens and is one of Delhi's top landmarks.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 90,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/India_Gate_in_New_Delhi_03-2016.jpg/1200px-India_Gate_in_New_Delhi_03-2016.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "delhi-red-fort",
+    "name": "Red Fort",
+    "state": "Delhi",
+    "district": "Old Delhi",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "The iconic red sandstone fort served as the main residence of Mughal emperors for 200 years and is a symbol of India's rich history.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 88,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Red_Fort_in_New_Delhi_03-2016_img3.jpg/1200px-Red_Fort_in_New_Delhi_03-2016_img3.jpg",
+    "timings": "9:30 AM – 4:30 PM (Closed Monday)",
+    "entryFee": "₹35 (Indian), ₹500 (Foreign)"
+  },
+  {
+    "id": "himachal-manali",
+    "name": "Rohtang Pass",
+    "state": "Himachal Pradesh",
+    "district": "Manali",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "At 3978m above sea level, Rohtang Pass offers stunning views of glaciers and barren landscapes, and is a base for skiing and snow activities.",
+    "bestVisitTime": "May to October",
+    "popularityScore": 89,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/RohtangPass.jpg/1200px-RohtangPass.jpg",
+    "timings": "8:00 AM – 6:00 PM",
+    "entryFee": "₹550 (Permit)"
+  },
+  {
+    "id": "shimla-mall-road",
+    "name": "Mall Road Shimla",
+    "state": "Himachal Pradesh",
+    "district": "Shimla",
+    "category": "Shopping",
+    "interests": [
+      "Shopping",
+      "Fun & Entertainment"
+    ],
+    "description": "The heart of Shimla, Mall Road is a vibrant promenade lined with shops, restaurants, colonial-era buildings and stunning Himalayan views.",
+    "bestVisitTime": "March to June, December to January",
+    "popularityScore": 78,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Mall_Road%2C_Shimla%2C_HP.jpg/1200px-Mall_Road%2C_Shimla%2C_HP.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "uttarakhand-haridwar",
+    "name": "Har Ki Pauri Haridwar",
+    "state": "Uttarakhand",
+    "district": "Haridwar",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Har-ki-Pauri is a famous ghat on the banks of the Ganges in Haridwar. The evening Ganga Aarti ceremony is a deeply spiritual experience.",
+    "bestVisitTime": "October to April",
+    "popularityScore": 87,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Haridwar_Ganga_Aarti.jpg/1200px-Haridwar_Ganga_Aarti.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "uttarakhand-rishikesh",
+    "name": "Rishikesh Adventure",
+    "state": "Uttarakhand",
+    "district": "Rishikesh",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "The 'Yoga Capital of the World' offers white-water rafting, bungee jumping, cliff jumping and yoga retreats on the banks of the Ganges.",
+    "bestVisitTime": "September to June",
+    "popularityScore": 91,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Rishikesh.jpg/1200px-Rishikesh.jpg",
+    "timings": "All day",
+    "entryFee": "Free (activities priced separately)"
+  },
+  {
+    "id": "karnataka-mysore-palace",
+    "name": "Mysore Palace",
+    "state": "Karnataka",
+    "district": "Mysuru",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "The magnificent Mysore Palace is one of India's most visited monuments. Illuminated by 97000 bulbs on Sundays, it's a truly royal experience.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 90,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Mysore_Palace_Morning.jpg/1200px-Mysore_Palace_Morning.jpg",
+    "timings": "10:00 AM – 5:30 PM",
+    "entryFee": "₹70 (Indian), ₹200 (Foreign)"
+  },
+  {
+    "id": "karnataka-coorg",
+    "name": "Coorg Coffee Estates",
+    "state": "Karnataka",
+    "district": "Kodagu",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Food"
+    ],
+    "description": "Known as the 'Scotland of India', Coorg offers lush coffee plantations, mist-covered hills, wildlife sanctuaries and the famous Kodava cuisine.",
+    "bestVisitTime": "October to June",
+    "popularityScore": 85,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Coorg_Landscape.jpg/1200px-Coorg_Landscape.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "tamilnadu-ooty",
+    "name": "Ooty Nilgiris",
+    "state": "Tamil Nadu",
+    "district": "Ooty",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Known as the 'Queen of Hill Stations', Ooty features the UNESCO-listed Nilgiri Mountain Railway, botanical gardens, and Ooty Lake.",
+    "bestVisitTime": "April to June, September to November",
+    "popularityScore": 88,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Ooty_Botanical_Garden.jpg/1200px-Ooty_Botanical_Garden.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "tamilnadu-mahabalipuram",
+    "name": "Mahabalipuram Shore Temple",
+    "state": "Tamil Nadu",
+    "district": "Mahabalipuram",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Spiritual"
+    ],
+    "description": "A UNESCO World Heritage Site, the Shore Temple is one of the oldest structural stone temples in South India, dating to the 7th century.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 82,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Shore_Temple%2C_Mahabalipuram%2C_India.jpg/1200px-Shore_Temple%2C_Mahabalipuram%2C_India.jpg",
+    "timings": "6:00 AM – 6:00 PM",
+    "entryFee": "₹40 (Indian), ₹600 (Foreign)"
+  },
+  {
+    "id": "maharashtra-gateway",
+    "name": "Gateway of India Mumbai",
+    "state": "Maharashtra",
+    "district": "Mumbai",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Shopping"
+    ],
+    "description": "An iconic arch monument built in 1924 on the harbour front of Mumbai, the Gateway of India overlooks the Arabian Sea.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 89,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Gateway_of_India.jpg/1200px-Gateway_of_India.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "maharashtra-ajanta",
+    "name": "Ajanta Caves",
+    "state": "Maharashtra",
+    "district": "Aurangabad",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Spiritual"
+    ],
+    "description": "A UNESCO World Heritage Site, these 2nd century BC Buddhist cave monuments contain some of the finest surviving examples of ancient Indian art.",
+    "bestVisitTime": "November to March",
+    "popularityScore": 87,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ajanta_cave1_1.jpg/1200px-Ajanta_cave1_1.jpg",
+    "timings": "9:00 AM – 5:30 PM (Closed Monday)",
+    "entryFee": "₹40 (Indian), ₹600 (Foreign)"
+  },
+  {
+    "id": "west-bengal-darjeeling",
+    "name": "Darjeeling Tea Garden & Toy Train",
+    "state": "West Bengal",
+    "district": "Darjeeling",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Food",
+      "Adventure"
+    ],
+    "description": "Famous for its panoramic views of the Himalayas including Kanchenjunga, UNESCO-listed Toy Train, and world-famous Darjeeling tea.",
+    "bestVisitTime": "March to May, October to November",
+    "popularityScore": 91,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Darjeeling_Toy_train.jpg/1200px-Darjeeling_Toy_train.jpg",
+    "timings": "All day",
+    "entryFee": "Free (Toy Train ₹1370–2310)"
+  },
+  {
+    "id": "assam-kaziranga",
+    "name": "Kaziranga National Park",
+    "state": "Assam",
+    "district": "Golaghat",
+    "category": "Wildlife",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "A UNESCO World Heritage Site home to the world's largest population of Indian one-horned rhinoceroses, tigers, elephants and wild water buffalo.",
+    "bestVisitTime": "November to April",
+    "popularityScore": 88,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Kaziranga_Rhino_Grassland.jpg/1200px-Kaziranga_Rhino_Grassland.jpg",
+    "timings": "8:00 AM – 4:00 PM",
+    "entryFee": "₹250 (Safari)"
+  },
+  {
+    "id": "meghalaya-cherrapunji",
+    "name": "Cherrapunji Living Root Bridges",
+    "state": "Meghalaya",
+    "district": "Cherrapunji",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "The world's wettest place is home to unique living root bridges formed by training the roots of rubber trees across streams over 15-20 years.",
+    "bestVisitTime": "October to June",
+    "popularityScore": 85,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Living_root_bridge%2C_Meghalaya.jpg/1200px-Living_root_bridge%2C_Meghalaya.jpg",
+    "timings": "All day",
+    "entryFee": "₹50 (Trek)"
+  },
+  {
+    "id": "ladakh-pangong",
+    "name": "Pangong Tso Lake",
+    "state": "Ladakh",
+    "district": "Pangong",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Stretching from India to China, this high-altitude saltwatter lake at 4350m is famous for its stunning colour-changing blue waters.",
+    "bestVisitTime": "May to September",
+    "popularityScore": 93,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/A_sunset_at_the_Pangong_Lake.jpg/1200px-A_sunset_at_the_Pangong_Lake.jpg",
+    "timings": "All day",
+    "entryFee": "₹400 (Permit)"
+  },
+  {
+    "id": "ladakh-leh",
+    "name": "Leh Palace & Stok Kangri",
+    "state": "Ladakh",
+    "district": "Leh",
+    "category": "Heritage",
+    "interests": [
+      "Adventure",
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "The ancient Leh Palace overlooking the city and the Stok Kangri peak offer an unparalleled Himalayan experience with Buddhist monastery visits.",
+    "bestVisitTime": "May to September",
+    "popularityScore": 90,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Leh_palace.jpg/1200px-Leh_palace.jpg",
+    "timings": "7:00 AM – 4:00 PM",
+    "entryFee": "₹25 (Palace)"
+  },
+  {
+    "id": "gujarat-rann-of-kutch",
+    "name": "Rann of Kutch",
+    "state": "Gujarat",
+    "district": "Kutch",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "The world's largest salt flat transforms into a stunning white landscape at sunset. The Rann Utsav festival celebrates local culture, food and crafts.",
+    "bestVisitTime": "November to February",
+    "popularityScore": 88,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Rann_of_Kutch.jpg/1200px-Rann_of_Kutch.jpg",
+    "timings": "All day",
+    "entryFee": "₹100 (Entry)"
+  },
+  {
+    "id": "gujarat-dwarka",
+    "name": "Dwarkadhish Temple",
+    "state": "Gujarat",
+    "district": "Dwarka",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "One of the four sacred dhamas of Hinduism, the Dwarkadhish Temple is a 5-storey structure dedicated to Lord Krishna with intricate carvings.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 82,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Dwarkadhish_Temple.jpg/800px-Dwarkadhish_Temple.jpg",
+    "timings": "6:00 AM – 1:00 PM, 5:00 PM – 9:30 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "odisha-puri-jagannath",
+    "name": "Jagannath Temple Puri",
+    "state": "Odisha",
+    "district": "Puri",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "One of the four sacred dhamas of Hinduism, the Jagannath Temple is famous for the annual Rath Yatra chariot festival celebrated worldwide.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 87,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Jagannath_temple_puri.jpg/800px-Jagannath_temple_puri.jpg",
+    "timings": "5:00 AM – 11:00 PM",
+    "entryFee": "Free (Hindus only)"
+  },
+  {
+    "id": "odisha-konark",
+    "name": "Konark Sun Temple",
+    "state": "Odisha",
+    "district": "Konark",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Spiritual"
+    ],
+    "description": "A UNESCO World Heritage Site, the 13th century Sun Temple is built in the shape of a gigantic chariot with intricately carved stone wheels.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 85,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Konarka_Temple.jpg/1200px-Konarka_Temple.jpg",
+    "timings": "6:00 AM – 8:00 PM",
+    "entryFee": "₹40 (Indian), ₹600 (Foreign)"
+  },
+  {
+    "id": "sikkim-gangtok",
+    "name": "Gangtok Rumtek Monastery",
+    "state": "Sikkim",
+    "district": "Gangtok",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "The Rumtek Monastery is the largest monastery in Sikkim and one of the most significant in the Buddhist world, surrounded by beautiful mountain scenery.",
+    "bestVisitTime": "March to June, October to December",
+    "popularityScore": 80,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Rumtek_Monastery.jpg/1200px-Rumtek_Monastery.jpg",
+    "timings": "9:00 AM – 5:00 PM",
+    "entryFee": "₹50"
+  },
+  {
+    "id": "meghalaya-shillong",
+    "name": "Shillong Peak & Umiam Lake",
+    "state": "Meghalaya",
+    "district": "Shillong",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Known as the 'Scotland of the East', Shillong Peak offers panoramic views of the city, while Umiam Lake is perfect for water sports.",
+    "bestVisitTime": "October to June",
+    "popularityScore": 78,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Umiam_lake_shillong.jpg/1200px-Umiam_lake_shillong.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "rajasthan-pushkar",
+    "name": "Pushkar Lake & Brahma Temple",
+    "state": "Rajasthan",
+    "district": "Pushkar",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "Pushkar is famous for its sacred lake, the only Brahma temple in the world, and the famous Pushkar Camel Fair held annually in November.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 82,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Pushkar_lake.jpg/1200px-Pushkar_lake.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "madhya-pradesh-khajuraho",
+    "name": "Khajuraho Temples",
+    "state": "Madhya Pradesh",
+    "district": "Khajuraho",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Spiritual"
+    ],
+    "description": "A UNESCO World Heritage Site, these medieval Hindu and Jain temples are famous for their nagara-style architecture and erotic sculptures.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 87,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Kandariya_mahadeva_temple.jpg/1200px-Kandariya_mahadeva_temple.jpg",
+    "timings": "Sunrise to Sunset",
+    "entryFee": "₹40 (Indian), ₹600 (Foreign)"
+  },
+  {
+    "id": "andhra-tirupati",
+    "name": "Tirumala Tirupati Temple",
+    "state": "Andhra Pradesh",
+    "district": "Tirupati",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "The Venkateswara Temple is the world's most visited pilgrimage site, atop Tirumala Hills. It is also among the wealthiest religious institutions.",
+    "bestVisitTime": "All year (avoid peak festival times)",
+    "popularityScore": 96,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Tirumala_temple.jpg/800px-Tirumala_temple.jpg",
+    "timings": "5:30 AM – 11:00 PM",
+    "entryFee": "Free (darshan) / ₹300 (Special darshan)"
+  },
+  {
+    "id": "bihar-bodhgaya",
+    "name": "Mahabodhi Temple Bodh Gaya",
+    "state": "Bihar",
+    "district": "Bodh Gaya",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "A UNESCO World Heritage Site marking the place of the Buddha's enlightenment, the Mahabodhi Temple complex houses the sacred Bodhi Tree.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 89,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Mahabodhi_Temple_at_Bodh_Gaya.jpg/800px-Mahabodhi_Temple_at_Bodh_Gaya.jpg",
+    "timings": "5:00 AM – 9:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "telangana-golconda",
+    "name": "Golconda Fort Hyderabad",
+    "state": "Telangana",
+    "district": "Hyderabad",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "A medieval fort famous for its acoustics — a hand clap at the entrance can be heard at the highest point. Known for the Kohinoor diamond museum.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 84,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Golconda_fort_Hyderabad.jpg/1200px-Golconda_fort_Hyderabad.jpg",
+    "timings": "9:00 AM – 5:30 PM",
+    "entryFee": "₹25 (Indian), ₹300 (Foreign)"
+  },
+  {
+    "id": "punjab-golden-temple",
+    "name": "Golden Temple Amritsar",
+    "state": "Punjab",
+    "district": "Amritsar",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Food"
+    ],
+    "description": "Harmandir Sahib, the holiest shrine in Sikhism, gleams in gold amidst the sacred Amrit Sarovar pool. The langar (free community meal) serves 100,000 daily.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 97,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Golden_Temple_reflection.jpg/1200px-Golden_Temple_reflection.jpg",
+    "timings": "Open 24 hours",
+    "entryFee": "Free"
+  },
+  {
+    "id": "kerala-kochi-fort",
+    "name": "Fort Kochi",
+    "state": "Kerala",
+    "district": "Kochi",
+    "category": "Heritage",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Historic coastal neighbourhood with colonial architecture and Chinese fishing nets.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600"
+  },
+  {
+    "id": "kerala-thekkady",
+    "name": "Thekkady Wildlife Sanctuary",
+    "state": "Kerala",
+    "district": "Idukki",
+    "category": "Wildlife",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Home to elephants and tigers in lush landscape surrounding Periyar Lake.",
+    "bestVisitTime": "October-May",
+    "popularityScore": 9.1,
+    "entryFee": "₹30-₹300",
+    "timings": "6 AM-6 PM",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600"
+  },
+  {
+    "id": "kerala-varkala",
+    "name": "Varkala Cliff Beach",
+    "state": "Kerala",
+    "district": "Thiruvananthapuram",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Dramatic red laterite cliffs above the Arabian Sea with mineral springs.",
+    "bestVisitTime": "November-March",
+    "popularityScore": 8.7,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+  },
+  {
+    "id": "kerala-wayanad",
+    "name": "Wayanad Wildlife Sanctuary",
+    "state": "Kerala",
+    "district": "Wayanad",
+    "category": "Wildlife",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Lush forests, spice plantations, tribal heritage and Western Ghats biodiversity.",
+    "bestVisitTime": "October-May",
+    "popularityScore": 8.8,
+    "entryFee": "₹30-₹150",
+    "timings": "6 AM-6 PM",
+    "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600"
+  },
+  {
+    "id": "kerala-padmanabha",
+    "name": "Padmanabhaswamy Temple",
+    "state": "Kerala",
+    "district": "Thiruvananthapuram",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "One of India most revered temples dedicated to Lord Vishnu with Dravidian architecture.",
+    "bestVisitTime": "Year-round",
+    "popularityScore": 9.2,
+    "entryFee": "Free",
+    "timings": "3:30 AM-7:30 PM",
+    "image": "https://images.unsplash.com/photo-1612437118882-4b02fb6499a4?w=600"
+  },
+  {
+    "id": "kerala-kovalam",
+    "name": "Kovalam Beach",
+    "state": "Kerala",
+    "district": "Thiruvananthapuram",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Crescent beach with Ayurvedic resorts, surfing, and stunning sunsets.",
+    "bestVisitTime": "November-March",
+    "popularityScore": 8.9,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1596895111956-bf1cf0599ce5?w=600"
+  },
+  {
+    "id": "kerala-kuttanad",
+    "name": "Kuttanad Backwaters",
+    "state": "Kerala",
+    "district": "Alappuzha",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "The Venice of the East - paddy fields below sea level with houseboat cruises.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.3,
+    "entryFee": "₹500-₹3000",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600"
+  },
+  {
+    "id": "rajasthan-ranthambore",
+    "name": "Ranthambore National Park",
+    "state": "Rajasthan",
+    "district": "Sawai Madhopur",
+    "category": "Wildlife",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Best tiger reserves set against dramatic ruined forts - unforgettable safari.",
+    "bestVisitTime": "October-June",
+    "popularityScore": 9.3,
+    "entryFee": "₹200-₹1500",
+    "timings": "6 AM-10 AM, 2:30 PM-6:30 PM",
+    "image": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=600"
+  },
+  {
+    "id": "rajasthan-bikaner",
+    "name": "Junagarh Fort Bikaner",
+    "state": "Rajasthan",
+    "district": "Bikaner",
+    "category": "Heritage",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Undefeated fort with stunning palaces, temples and royal museum.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.6,
+    "entryFee": "₹100-₹500",
+    "timings": "10 AM-4:30 PM",
+    "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600"
+  },
+  {
+    "id": "rajasthan-mount-abu",
+    "name": "Dilwara Temples Mount Abu",
+    "state": "Rajasthan",
+    "district": "Sirohi",
+    "category": "Spiritual",
+    "interests": [
+      "Nature",
+      "Spiritual"
+    ],
+    "description": "Rajasthan only hill station with magnificent Jain temples and Nakki Lake.",
+    "bestVisitTime": "November-March",
+    "popularityScore": 8.5,
+    "entryFee": "Free-₹100",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?w=600"
+  },
+  {
+    "id": "rajasthan-chittorgarh",
+    "name": "Chittorgarh Fort",
+    "state": "Rajasthan",
+    "district": "Chittorgarh",
+    "category": "Heritage",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "India largest fort complex with legendary tales of Rajput honour and valour.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9,
+    "entryFee": "₹50-₹200",
+    "timings": "7 AM-6 PM",
+    "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?w=600"
+  },
+  {
+    "id": "up-sarnath",
+    "name": "Sarnath",
+    "state": "Uttar Pradesh",
+    "district": "Varanasi",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "Where Buddha gave his first sermon - ancient Buddhist site of great tranquility.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.8,
+    "entryFee": "₹15-₹20",
+    "timings": "Sunrise-Sunset",
+    "image": "https://images.unsplash.com/photo-1512004217487-27e7c01f14f5?w=600"
+  },
+  {
+    "id": "up-vrindavan",
+    "name": "Vrindavan",
+    "state": "Uttar Pradesh",
+    "district": "Mathura",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "Sacred town of Lord Krishna with thousands of temples and age-old traditions.",
+    "bestVisitTime": "August-March",
+    "popularityScore": 9,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1583321500900-82807e458f3c?w=600"
+  },
+  {
+    "id": "up-lucknow-imambara",
+    "name": "Bara Imambara Lucknow",
+    "state": "Uttar Pradesh",
+    "district": "Lucknow",
+    "category": "Heritage",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Grand Mughal-era shrine with the famous Bhul Bhulaiya maze - an architectural marvel.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.7,
+    "entryFee": "₹25-₹500",
+    "timings": "6 AM-5 PM",
+    "image": "https://images.unsplash.com/photo-1596404643964-7c81b374e4af?w=600"
+  },
+  {
+    "id": "up-prayagraj",
+    "name": "Triveni Sangam Prayagraj",
+    "state": "Uttar Pradesh",
+    "district": "Prayagraj",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Sacred confluence of Ganga, Yamuna and Saraswati - Hinduism most revered pilgrimage.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.1,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1609953186779-b41cdfc672fe?w=600"
+  },
+  {
+    "id": "delhi-qutub",
+    "name": "Qutub Minar",
+    "state": "Delhi",
+    "district": "South Delhi",
+    "category": "Heritage",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "UNESCO World Heritage - tallest brick minaret in the world from 12th century.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.2,
+    "entryFee": "₹30-₹500",
+    "timings": "7 AM-5 PM",
+    "image": "https://images.unsplash.com/photo-1548013146-72479768bada?w=600"
+  },
+  {
+    "id": "delhi-humayun",
+    "name": "Humayun Tomb",
+    "state": "Delhi",
+    "district": "Central Delhi",
+    "category": "Heritage",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Stunning Mughal garden tomb - UNESCO World Heritage, template for Taj Mahal.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.9,
+    "entryFee": "₹30-₹500",
+    "timings": "Sunrise-Sunset",
+    "image": "https://images.unsplash.com/photo-1585416102427-3a6a4b1d3bc3?w=600"
+  },
+  {
+    "id": "delhi-lotus-temple",
+    "name": "Lotus Temple",
+    "state": "Delhi",
+    "district": "South Delhi",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "Stunning Bahai House of Worship in lotus shape - open to all faiths, deeply peaceful.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.8,
+    "entryFee": "Free",
+    "timings": "9 AM-5:30 PM",
+    "image": "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=600"
+  },
+  {
+    "id": "delhi-chandni-chowk",
+    "name": "Chandni Chowk Old Delhi",
+    "state": "Delhi",
+    "district": "Old Delhi",
+    "category": "Shopping",
+    "interests": [
+      "Shopping",
+      "Food"
+    ],
+    "description": "Delhi oldest market - maze of spices, street food, textiles and culture.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9,
+    "entryFee": "Free",
+    "timings": "9 AM-8 PM",
+    "image": "https://images.unsplash.com/photo-1598301257942-e3f77130e72a?w=600"
+  },
+  {
+    "id": "hp-shimla",
+    "name": "Shimla Mall Road",
+    "state": "Himachal Pradesh",
+    "district": "Shimla",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Shopping"
+    ],
+    "description": "Colonial hill station capital with the iconic Mall Road and sweeping Himalayan views.",
+    "bestVisitTime": "March-June, Dec-Jan",
+    "popularityScore": 8.9,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600"
+  },
+  {
+    "id": "hp-spiti",
+    "name": "Spiti Valley",
+    "state": "Himachal Pradesh",
+    "district": "Lahaul and Spiti",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "Cold desert mountain valley with ancient monasteries and dramatic landscapes.",
+    "bestVisitTime": "May-October",
+    "popularityScore": 9.1,
+    "entryFee": "₹50",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=600"
+  },
+  {
+    "id": "hp-dharamshala",
+    "name": "McLeod Ganj Dharamshala",
+    "state": "Himachal Pradesh",
+    "district": "Kangra",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Home of the Dalai Lama with Himalayan treks and Buddhist monasteries.",
+    "bestVisitTime": "March-June, Sep-Nov",
+    "popularityScore": 9,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1517760444937-f6397edcbbcd?w=600"
+  },
+  {
+    "id": "hp-kullu",
+    "name": "Kullu Valley",
+    "state": "Himachal Pradesh",
+    "district": "Kullu",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "River rafting, paragliding, apple orchards and the Great Himalayan National Park.",
+    "bestVisitTime": "April-June, Oct-Nov",
+    "popularityScore": 8.8,
+    "entryFee": "Free-₹500",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1565073624497-7144969b3f93?w=600"
+  },
+  {
+    "id": "uk-kedarnath",
+    "name": "Kedarnath Temple",
+    "state": "Uttarakhand",
+    "district": "Rudraprayag",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Adventure"
+    ],
+    "description": "Jyotirlinga shrine of Lord Shiva at 3583m in the Himalayas - a sacred trek.",
+    "bestVisitTime": "May-June, Sep-Oct",
+    "popularityScore": 9.5,
+    "entryFee": "Free",
+    "timings": "4 AM-9 PM",
+    "image": "https://images.unsplash.com/photo-1609681603698-5e3f94a9c52a?w=600"
+  },
+  {
+    "id": "uk-nainital",
+    "name": "Naini Lake Nainital",
+    "state": "Uttarakhand",
+    "district": "Nainital",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Serene pear-shaped lake surrounded by hills with boating and Himalayan panoramas.",
+    "bestVisitTime": "March-June, Sep-Nov",
+    "popularityScore": 9,
+    "entryFee": "Free-₹200",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1574096079513-d8259312b785?w=600"
+  },
+  {
+    "id": "uk-valley-of-flowers",
+    "name": "Valley of Flowers",
+    "state": "Uttarakhand",
+    "district": "Chamoli",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "UNESCO World Heritage blooming with hundreds of alpine wildflowers.",
+    "bestVisitTime": "July-September",
+    "popularityScore": 9.2,
+    "entryFee": "₹150-₹600",
+    "timings": "Sunrise-Sunset",
+    "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600"
+  },
+  {
+    "id": "uk-jim-corbett",
+    "name": "Jim Corbett National Park",
+    "state": "Uttarakhand",
+    "district": "Nainital",
+    "category": "Wildlife",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "India oldest national park - famous for Bengal tigers and rich biodiversity.",
+    "bestVisitTime": "November-June",
+    "popularityScore": 9.3,
+    "entryFee": "₹200-₹2500",
+    "timings": "6 AM-9 AM, 3 PM-6 PM",
+    "image": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=600"
+  },
+  {
+    "id": "goa-palolem",
+    "name": "Palolem Beach",
+    "state": "Goa",
+    "district": "South Goa",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Crescent beach with calm waters, swaying palms and lively beach shacks.",
+    "bestVisitTime": "November-March",
+    "popularityScore": 9,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600"
+  },
+  {
+    "id": "goa-old-churches",
+    "name": "Old Goa Basilica of Bom Jesus",
+    "state": "Goa",
+    "district": "North Goa",
+    "category": "Heritage",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "UNESCO World Heritage churches housing St. Francis Xavier relics.",
+    "bestVisitTime": "November-March",
+    "popularityScore": 8.7,
+    "entryFee": "Free",
+    "timings": "9 AM-6:30 PM",
+    "image": "https://images.unsplash.com/photo-1598305438932-e5cbbfbb40b3?w=600"
+  },
+  {
+    "id": "goa-anjuna",
+    "name": "Anjuna Beach and Flea Market",
+    "state": "Goa",
+    "district": "North Goa",
+    "category": "Shopping",
+    "interests": [
+      "Shopping",
+      "Fun & Entertainment"
+    ],
+    "description": "Famous hippie beach with legendary Wednesday flea market for shopping and music.",
+    "bestVisitTime": "November-March",
+    "popularityScore": 8.8,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1571757767119-68b8dbed8c97?w=600"
+  },
+  {
+    "id": "goa-calangute",
+    "name": "Calangute Beach",
+    "state": "Goa",
+    "district": "North Goa",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Queen of Beaches - the largest and most popular beach in North Goa.",
+    "bestVisitTime": "November-March",
+    "popularityScore": 8.9,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+  },
+  {
+    "id": "wb-sundarbans",
+    "name": "Sundarbans National Park",
+    "state": "West Bengal",
+    "district": "South 24 Parganas",
+    "category": "Wildlife",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Worlds largest mangrove forest and home of the Royal Bengal Tiger - UNESCO site.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.2,
+    "entryFee": "₹150-₹1000",
+    "timings": "6 AM-6 PM",
+    "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600"
+  },
+  {
+    "id": "wb-victoria-memorial",
+    "name": "Victoria Memorial Kolkata",
+    "state": "West Bengal",
+    "district": "Kolkata",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "Magnificent white marble monument and museum in lush gardens.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9,
+    "entryFee": "₹30-₹200",
+    "timings": "10 AM-5 PM",
+    "image": "https://images.unsplash.com/photo-1562979314-bee7453e911c?w=600"
+  },
+  {
+    "id": "wb-howrah-bridge",
+    "name": "Howrah Bridge",
+    "state": "West Bengal",
+    "district": "Kolkata",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "Iconic cantilever bridge over the Hooghly River - symbol of Kolkata.",
+    "bestVisitTime": "October-February",
+    "popularityScore": 8.8,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=600"
+  },
+  {
+    "id": "wb-dakshineswar",
+    "name": "Dakshineswar Kali Temple",
+    "state": "West Bengal",
+    "district": "Kolkata",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Revered Kali temple on the Hooghly River, associated with Sri Ramakrishna.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.1,
+    "entryFee": "Free",
+    "timings": "6 AM-12 PM, 3 PM-8:30 PM",
+    "image": "https://images.unsplash.com/photo-1612437118882-4b02fb6499a4?w=600"
+  },
+  {
+    "id": "mh-gateway",
+    "name": "Gateway of India Mumbai",
+    "state": "Maharashtra",
+    "district": "Mumbai",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "Iconic triumphal arch on Mumbai waterfront - the city most beloved landmark.",
+    "bestVisitTime": "November-March",
+    "popularityScore": 9.4,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1529253355930-ddbe423a2ac7?w=600"
+  },
+  {
+    "id": "mh-ajanta",
+    "name": "Ajanta Caves",
+    "state": "Maharashtra",
+    "district": "Aurangabad",
+    "category": "Heritage",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "UNESCO Buddhist cave monuments with extraordinary ancient paintings from 2nd century BC.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.3,
+    "entryFee": "₹40-₹600",
+    "timings": "9 AM-5:30 PM",
+    "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600"
+  },
+  {
+    "id": "mh-ellora",
+    "name": "Ellora Caves",
+    "state": "Maharashtra",
+    "district": "Aurangabad",
+    "category": "Heritage",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "UNESCO - 34 rock-cut caves representing Hindu, Buddhist and Jain art and architecture.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.2,
+    "entryFee": "₹40-₹600",
+    "timings": "6 AM-6 PM",
+    "image": "https://images.unsplash.com/photo-1604537529428-15bcbeecfe4d?w=600"
+  },
+  {
+    "id": "mh-shirdi",
+    "name": "Sai Baba Temple Shirdi",
+    "state": "Maharashtra",
+    "district": "Ahmednagar",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "One of India most visited pilgrimage sites - Sai Baba sacred samadhi.",
+    "bestVisitTime": "Year-round",
+    "popularityScore": 9.5,
+    "entryFee": "Free",
+    "timings": "4 AM-11 PM",
+    "image": "https://images.unsplash.com/photo-1612437118882-4b02fb6499a4?w=600"
+  },
+  {
+    "id": "mh-lonavala",
+    "name": "Lonavala Hill Station",
+    "state": "Maharashtra",
+    "district": "Pune",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Scenic hill station with breathtaking valleys, misty waterfalls and ancient forts.",
+    "bestVisitTime": "June-September, Nov-Feb",
+    "popularityScore": 8.7,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600"
+  },
+  {
+    "id": "kn-mysore",
+    "name": "Mysore Palace",
+    "state": "Karnataka",
+    "district": "Mysuru",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "Ornate palace of Wadiyar dynasty - spectacular when illuminated on Sundays.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.5,
+    "entryFee": "₹70-₹200",
+    "timings": "10 AM-5:30 PM",
+    "image": "https://images.unsplash.com/photo-1544930504-5e9707a5db04?w=600"
+  },
+  {
+    "id": "kn-coorg",
+    "name": "Coorg Coffee Estates",
+    "state": "Karnataka",
+    "district": "Kodagu",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "India coffee capital with misty hills, aromatic plantations and wildlife safaris.",
+    "bestVisitTime": "October-May",
+    "popularityScore": 9.1,
+    "entryFee": "Free-₹500",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1566501206188-5dd0cf160a0e?w=600"
+  },
+  {
+    "id": "kn-hampi",
+    "name": "Hampi Ruins",
+    "state": "Karnataka",
+    "district": "Vijayanagara",
+    "category": "Heritage",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "UNESCO World Heritage ruins of the Vijayanagara Empire across bouldered landscapes.",
+    "bestVisitTime": "October-February",
+    "popularityScore": 9.3,
+    "entryFee": "₹40-₹600",
+    "timings": "6 AM-6 PM",
+    "image": "https://images.unsplash.com/photo-1581972756564-e1f6e1e46c44?w=600"
+  },
+  {
+    "id": "kn-jog-falls",
+    "name": "Jog Falls",
+    "state": "Karnataka",
+    "district": "Shimoga",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "India second-highest waterfall at 253m most spectacular after monsoon.",
+    "bestVisitTime": "July-December",
+    "popularityScore": 9,
+    "entryFee": "Free-₹50",
+    "timings": "8 AM-6 PM",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600"
+  },
+  {
+    "id": "kn-badami",
+    "name": "Badami Cave Temples",
+    "state": "Karnataka",
+    "district": "Bagalkot",
+    "category": "Heritage",
+    "interests": [
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "6th-century rock-cut cave temples with Chalukyan art over a red sandstone gorge.",
+    "bestVisitTime": "October-April",
+    "popularityScore": 8.7,
+    "entryFee": "₹25-₹300",
+    "timings": "6 AM-6 PM",
+    "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600"
+  },
+  {
+    "id": "tn-meenakshi",
+    "name": "Meenakshi Temple Madurai",
+    "state": "Tamil Nadu",
+    "district": "Madurai",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "Breathtaking Dravidian temple complex with 14 colourful gopurams - one of Indias finest.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.6,
+    "entryFee": "Free-₹50",
+    "timings": "5 AM-12:30 PM, 4 PM-10 PM",
+    "image": "https://images.unsplash.com/photo-1586193639459-b96c18a08c7b?w=600"
+  },
+  {
+    "id": "tn-ooty",
+    "name": "Ooty Nilgiri Hills",
+    "state": "Tamil Nadu",
+    "district": "Nilgiris",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Queen of Hill Stations with tea gardens, Botanical Gardens and the Nilgiri Railway.",
+    "bestVisitTime": "April-June, Sep-Nov",
+    "popularityScore": 9,
+    "entryFee": "Free-₹200",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1566952977296-50d56b2e24bc?w=600"
+  },
+  {
+    "id": "tn-mahabalipuram",
+    "name": "Mahabalipuram Shore Temple",
+    "state": "Tamil Nadu",
+    "district": "Chengalpattu",
+    "category": "Heritage",
+    "interests": [
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "UNESCO rock-cut temples on the Bay of Bengal coast - Pallava dynasty masterpiece.",
+    "bestVisitTime": "October-February",
+    "popularityScore": 9.1,
+    "entryFee": "₹40-₹600",
+    "timings": "6 AM-6 PM",
+    "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600"
+  },
+  {
+    "id": "tn-thanjavur",
+    "name": "Brihadeeswarar Temple Thanjavur",
+    "state": "Tamil Nadu",
+    "district": "Thanjavur",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "UNESCO Chola temple from 11th century - the enormous lingam and vimana are awe-inspiring.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.4,
+    "entryFee": "Free",
+    "timings": "6 AM-12 PM, 4 PM-8:30 PM",
+    "image": "https://images.unsplash.com/photo-1612437118882-4b02fb6499a4?w=600"
+  },
+  {
+    "id": "tn-kodaikanal",
+    "name": "Kodaikanal Lake",
+    "state": "Tamil Nadu",
+    "district": "Dindigul",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Charming hill station with star-shaped lake, pine forests and Silver Cascade Falls.",
+    "bestVisitTime": "April-June, Sep-Nov",
+    "popularityScore": 8.8,
+    "entryFee": "Free-₹200",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+  },
+  {
+    "id": "gj-statue-unity",
+    "name": "Statue of Unity",
+    "state": "Gujarat",
+    "district": "Narmada",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "Worlds tallest statue (182m) of Sardar Vallabhbhai Patel overlooking Narmada River.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.3,
+    "entryFee": "₹150-₹350",
+    "timings": "8 AM-6 PM",
+    "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600"
+  },
+  {
+    "id": "gj-rann-of-kutch",
+    "name": "Rann of Kutch",
+    "state": "Gujarat",
+    "district": "Kutch",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Worlds largest salt desert shimmering under full moon during Rann Utsav.",
+    "bestVisitTime": "November-February",
+    "popularityScore": 9.4,
+    "entryFee": "₹100",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=600"
+  },
+  {
+    "id": "gj-somnath",
+    "name": "Somnath Temple",
+    "state": "Gujarat",
+    "district": "Gir Somnath",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "First of 12 Jyotirlingas - magnificent temple on Arabian Sea coast.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.5,
+    "entryFee": "Free",
+    "timings": "6 AM-9:30 PM",
+    "image": "https://images.unsplash.com/photo-1612437118882-4b02fb6499a4?w=600"
+  },
+  {
+    "id": "gj-gir",
+    "name": "Gir National Park",
+    "state": "Gujarat",
+    "district": "Junagadh",
+    "category": "Wildlife",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Only habitat of the Asiatic lion in the world - thrilling safaris.",
+    "bestVisitTime": "December-June",
+    "popularityScore": 9.2,
+    "entryFee": "₹100-₹2500",
+    "timings": "6 AM-9 AM, 3 PM-6 PM",
+    "image": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=600"
+  },
+  {
+    "id": "pb-wagah",
+    "name": "Wagah Border Ceremony",
+    "state": "Punjab",
+    "district": "Amritsar",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Electrifying flag-lowering ceremony at India-Pakistan border - deeply patriotic.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9,
+    "entryFee": "Free",
+    "timings": "Sunset ceremony daily",
+    "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600"
+  },
+  {
+    "id": "pb-jallianwala",
+    "name": "Jallianwala Bagh",
+    "state": "Punjab",
+    "district": "Amritsar",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Solemn memorial garden where hundreds were killed in 1919 - a moving heritage site.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.9,
+    "entryFee": "Free",
+    "timings": "6:30 AM-7:30 PM",
+    "image": "https://images.unsplash.com/photo-1548013146-72479768bada?w=600"
+  },
+  {
+    "id": "pb-anandpur",
+    "name": "Anandpur Sahib",
+    "state": "Punjab",
+    "district": "Rupnagar",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "One of Sikhism most sacred sites with Virasat-e-Khalsa museum and fortress gurudwara.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.8,
+    "entryFee": "Free-₹100",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1612437118882-4b02fb6499a4?w=600"
+  },
+  {
+    "id": "ap-tirupati",
+    "name": "Tirumala Tirupati Temple",
+    "state": "Andhra Pradesh",
+    "district": "Tirupati",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Most-visited pilgrimage site in the world - Lord Venkateswara hilltop abode.",
+    "bestVisitTime": "Year-round",
+    "popularityScore": 9.8,
+    "entryFee": "Free-₹300",
+    "timings": "2:30 AM-1 AM",
+    "image": "https://images.unsplash.com/photo-1612437118882-4b02fb6499a4?w=600"
+  },
+  {
+    "id": "ap-araku",
+    "name": "Araku Valley",
+    "state": "Andhra Pradesh",
+    "district": "Visakhapatnam",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Breathtaking hill station with coffee estates, tribal culture and scenic train journey.",
+    "bestVisitTime": "October-February",
+    "popularityScore": 8.8,
+    "entryFee": "Free-₹100",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1566952977296-50d56b2e24bc?w=600"
+  },
+  {
+    "id": "ap-borra-caves",
+    "name": "Borra Caves",
+    "state": "Andhra Pradesh",
+    "district": "Visakhapatnam",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "Million-year-old limestone caves with spectacular formations in the Araku Valley.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.5,
+    "entryFee": "₹65-₹100",
+    "timings": "10 AM-5 PM",
+    "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600"
+  },
+  {
+    "id": "ap-lepakshi",
+    "name": "Lepakshi Temple",
+    "state": "Andhra Pradesh",
+    "district": "Anantapur",
+    "category": "Heritage",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "16th-century Vijayanagara temple with India largest Nandi statue and hanging pillar.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.7,
+    "entryFee": "Free-₹25",
+    "timings": "6 AM-6 PM",
+    "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600"
+  },
+  {
+    "id": "tg-charminar",
+    "name": "Charminar Hyderabad",
+    "state": "Telangana",
+    "district": "Hyderabad",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Shopping"
+    ],
+    "description": "Iconic 16th-century monument and mosque at the heart of old Hyderabad.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.3,
+    "entryFee": "₹25-₹300",
+    "timings": "9:30 AM-5:30 PM",
+    "image": "https://images.unsplash.com/photo-1548013146-72479768bada?w=600"
+  },
+  {
+    "id": "tg-ramoji",
+    "name": "Ramoji Film City",
+    "state": "Telangana",
+    "district": "Hyderabad",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Worlds largest integrated film studio complex - theme park and entertainment.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.9,
+    "entryFee": "₹1300-₹1800",
+    "timings": "9 AM-5:30 PM",
+    "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600"
+  },
+  {
+    "id": "tg-warangal",
+    "name": "Warangal Fort",
+    "state": "Telangana",
+    "district": "Warangal",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "Impressive Kakatiya dynasty fort with ornate stone gateways.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.5,
+    "entryFee": "₹25-₹300",
+    "timings": "9 AM-5 PM",
+    "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600"
+  },
+  {
+    "id": "as-kamakhya",
+    "name": "Kamakhya Temple",
+    "state": "Assam",
+    "district": "Kamrup Metropolitan",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Most powerful Shakti Peetha in India perched on Nilachal Hill over Guwahati.",
+    "bestVisitTime": "October-April",
+    "popularityScore": 9.2,
+    "entryFee": "Free-₹50",
+    "timings": "5:30 AM-10 PM",
+    "image": "https://images.unsplash.com/photo-1612437118882-4b02fb6499a4?w=600"
+  },
+  {
+    "id": "as-majuli",
+    "name": "Majuli Island",
+    "state": "Assam",
+    "district": "Majuli",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Worlds largest river island with Vaishnavite monasteries and migratory birds.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.7,
+    "entryFee": "Free",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+  },
+  {
+    "id": "as-tezpur",
+    "name": "Agnigarh Hill Tezpur",
+    "state": "Assam",
+    "district": "Sonitpur",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Spiritual"
+    ],
+    "description": "Park on a hilltop with mythological significance and Brahmaputra panoramas.",
+    "bestVisitTime": "October-April",
+    "popularityScore": 8.3,
+    "entryFee": "₹10",
+    "timings": "6 AM-6 PM",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600"
+  },
+  {
+    "id": "br-mahabodhi",
+    "name": "Mahabodhi Temple Bodh Gaya",
+    "state": "Bihar",
+    "district": "Gaya",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "UNESCO World Heritage - where Gautama Buddha attained enlightenment under the Bodhi Tree.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9.7,
+    "entryFee": "Free",
+    "timings": "5 AM-9 PM",
+    "image": "https://images.unsplash.com/photo-1512004217487-27e7c01f14f5?w=600"
+  },
+  {
+    "id": "br-nalanda",
+    "name": "Nalanda University Ruins",
+    "state": "Bihar",
+    "district": "Nalanda",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "Ruins of the ancient worlds foremost centre of learning from 5th century AD.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 9,
+    "entryFee": "₹25-₹300",
+    "timings": "9 AM-5 PM",
+    "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600"
+  },
+  {
+    "id": "br-rajgir",
+    "name": "Rajgir Hills",
+    "state": "Bihar",
+    "district": "Nalanda",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "Ancient city sacred to Buddhists, Jains and Hindus with UNESCO Stupa.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.6,
+    "entryFee": "Free-₹100",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1512004217487-27e7c01f14f5?w=600"
+  },
+  {
+    "id": "gj-rann",
+    "name": "Rann of Kutch",
+    "state": "Gujarat",
+    "district": "Kutch",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Worlds largest salt desert shimmering under the full moon in Rann Utsav.",
+    "bestVisitTime": "November-February",
+    "popularityScore": 9.4,
+    "entryFee": "Rs100",
+    "timings": "Open all day",
+    "image": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=600"
+  },
+  {
+    "id": "ap-borra",
+    "name": "Borra Caves",
+    "state": "Andhra Pradesh",
+    "district": "Visakhapatnam",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "Million-year-old limestone caves with spectacular formations.",
+    "bestVisitTime": "October-March",
+    "popularityScore": 8.5,
+    "entryFee": "Rs65-Rs100",
+    "timings": "10 AM-5 PM",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600"
+  },
+  {
+    "id": "up-lucknow-bara-imambara",
+    "name": "Bara Imambara",
+    "state": "Uttar Pradesh",
+    "district": "Lucknow",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Spiritual"
+    ],
+    "description": "A magnificent 18th-century Shia shrine built by Nawab Asaf ud Daula with a mysterious Bhool Bhulaiya labyrinth inside.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 84,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Bara_Imambara%2C_Lucknow.jpg/1200px-Bara_Imambara%2C_Lucknow.jpg",
+    "timings": "6:00 AM – 5:00 PM",
+    "entryFee": "₹25 (Indian)"
+  },
+  {
+    "id": "up-lucknow-chowk",
+    "name": "Chowk Bazaar Lucknow",
+    "state": "Uttar Pradesh",
+    "district": "Lucknow",
+    "category": "Shopping",
+    "interests": [
+      "Shopping",
+      "Food"
+    ],
+    "description": "Historic marketplace famous for chikankari embroidery, kebabs and the iconic Tunday Kababi restaurant.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1585999636843-e1a3f2b67e97?w=600",
+    "timings": "10:00 AM – 9:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "up-prayagraj-triveni",
+    "name": "Triveni Sangam Prayagraj",
+    "state": "Uttar Pradesh",
+    "district": "Prayagraj",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Sacred confluence of Ganga, Yamuna and the mythical Saraswati. Site of the world's largest human gathering, Kumbh Mela.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 90,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Triveni_Sangam%2C_Allahabad.jpg/1200px-Triveni_Sangam%2C_Allahabad.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "up-ayodhya-ram-mandir",
+    "name": "Ram Mandir Ayodhya",
+    "state": "Uttar Pradesh",
+    "district": "Ayodhya",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "The newly built magnificent temple at the birthplace of Lord Rama, one of India's most sacred and historically significant sites.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 97,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Ram_Mandir_Ayodhya.jpg/1200px-Ram_Mandir_Ayodhya.jpg",
+    "timings": "7:00 AM – 11:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "up-vrindavan-banke-bihari",
+    "name": "Banke Bihari Temple Vrindavan",
+    "state": "Uttar Pradesh",
+    "district": "Vrindavan",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "One of the most famous Krishna temples, known for its unique darshan style and the joyful Holi celebrations.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 88,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Banke_Bihari_Temple.jpg/800px-Banke_Bihari_Temple.jpg",
+    "timings": "7:00 AM – 12:00 PM, 4:00 PM – 9:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "raj-jodhpur-mehrangarh",
+    "name": "Mehrangarh Fort",
+    "state": "Rajasthan",
+    "district": "Jodhpur",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Adventure"
+    ],
+    "description": "One of India's largest forts, perched 400 ft above the Blue City. Its museum houses a priceless collection of royal artefacts.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 93,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mehrangarh_Fort.jpg/1200px-Mehrangarh_Fort.jpg",
+    "timings": "9:00 AM – 5:00 PM",
+    "entryFee": "₹100 (Indian)"
+  },
+  {
+    "id": "raj-bikaner-junagarh",
+    "name": "Junagarh Fort Bikaner",
+    "state": "Rajasthan",
+    "district": "Bikaner",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "A formidable fort constructed in 1593 that was never conquered. Houses magnificent palaces, temples and a war museum.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 82,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Junagarh_Fort_Bikaner.jpg/1200px-Junagarh_Fort_Bikaner.jpg",
+    "timings": "10:00 AM – 4:30 PM",
+    "entryFee": "₹50 (Indian)"
+  },
+  {
+    "id": "raj-chittorgarh-fort",
+    "name": "Chittorgarh Fort",
+    "state": "Rajasthan",
+    "district": "Chittorgarh",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Adventure"
+    ],
+    "description": "The largest fort in India by area, a UNESCO World Heritage Site filled with tragic Rajput history, towers and temples.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 87,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Chittorgarh_Fort.jpg/1200px-Chittorgarh_Fort.jpg",
+    "timings": "9:00 AM – 6:00 PM",
+    "entryFee": "₹40 (Indian)"
+  },
+  {
+    "id": "raj-ranthambore",
+    "name": "Ranthambore National Park",
+    "state": "Rajasthan",
+    "district": "Sawai Madhopur",
+    "category": "Wildlife",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "One of India's best places to spot wild Bengal tigers in their natural habitat, set around a 10th century fort.",
+    "bestVisitTime": "November to April",
+    "popularityScore": 91,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Ranthambore_Tiger.jpg/1200px-Ranthambore_Tiger.jpg",
+    "timings": "6:00 AM – 10:00 AM, 2:30 PM – 6:00 PM",
+    "entryFee": "₹200 + Safari"
+  },
+  {
+    "id": "raj-mount-abu-dilwara",
+    "name": "Dilwara Temples Mount Abu",
+    "state": "Rajasthan",
+    "district": "Mount Abu",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "Breathtaking 11th–13th century Jain temples renowned for exquisitely detailed marble carvings considered among the finest in the world.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 86,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Dilwara_Temple.jpg/1200px-Dilwara_Temple.jpg",
+    "timings": "12:00 PM – 6:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "hp-dharamshala-mcleodganj",
+    "name": "McLeod Ganj & Namgyal Monastery",
+    "state": "Himachal Pradesh",
+    "district": "Dharamshala",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "Home of the Dalai Lama and Tibetan government-in-exile; Namgyal Monastery is the largest Tibetan monastery outside Tibet.",
+    "bestVisitTime": "March to June, October to December",
+    "popularityScore": 89,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Namgyal_Monastery_McLeod_Ganj.jpg/1200px-Namgyal_Monastery_McLeod_Ganj.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "hp-kullu-great-himalayan",
+    "name": "Great Himalayan National Park",
+    "state": "Himachal Pradesh",
+    "district": "Kullu",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "A UNESCO World Heritage Site with pristine alpine meadows, snow-capped peaks and rich biodiversity including snow leopards.",
+    "bestVisitTime": "May to June, September to October",
+    "popularityScore": 83,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/GHNP_Himachal.jpg/1200px-GHNP_Himachal.jpg",
+    "timings": "Sunrise to Sunset",
+    "entryFee": "₹200 (Permit)"
+  },
+  {
+    "id": "hp-spiti-key-monastery",
+    "name": "Key Monastery Spiti",
+    "state": "Himachal Pradesh",
+    "district": "Lahaul and Spiti",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Adventure"
+    ],
+    "description": "A spectacular 1000-year-old Tibetan Buddhist monastery at 4166m, perched atop a rocky hill in the remote Spiti Valley.",
+    "bestVisitTime": "May to October",
+    "popularityScore": 85,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Key_Monastery_Spiti.jpg/1200px-Key_Monastery_Spiti.jpg",
+    "timings": "8:00 AM – 6:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "uk-nainital-lake",
+    "name": "Naini Lake",
+    "state": "Uttarakhand",
+    "district": "Nainital",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "A pear-shaped natural freshwater lake surrounded by hills. Boating on the lake with views of Naina Devi temple is iconic.",
+    "bestVisitTime": "March to June, September to November",
+    "popularityScore": 87,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Naini_Lake%2C_Nainital.jpg/1200px-Naini_Lake%2C_Nainital.jpg",
+    "timings": "All day",
+    "entryFee": "Free (Boating ₹120)"
+  },
+  {
+    "id": "uk-mussoorie-kempty",
+    "name": "Kempty Falls Mussoorie",
+    "state": "Uttarakhand",
+    "district": "Mussoorie",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "A stunning 40-ft waterfall set amidst green hills near Mussoorie. Popular bathing spot and one of Uttarakhand's top attractions.",
+    "bestVisitTime": "March to October",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600",
+    "timings": "8:00 AM – 6:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "uk-kedarnath-temple",
+    "name": "Kedarnath Temple",
+    "state": "Uttarakhand",
+    "district": "Kedarnath",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Adventure"
+    ],
+    "description": "One of the 12 Jyotirlingas of Lord Shiva at 3583m in the Himalayas. Part of the sacred Char Dham pilgrimage circuit.",
+    "bestVisitTime": "May to June, September to October",
+    "popularityScore": 94,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Kedarnath_temple.jpg/1200px-Kedarnath_temple.jpg",
+    "timings": "4:00 AM – 9:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "uk-badrinath-temple",
+    "name": "Badrinath Temple",
+    "state": "Uttarakhand",
+    "district": "Badrinath",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "One of the holiest Hindu temples dedicated to Lord Vishnu, set amidst towering Garhwal Himalayas. Part of Char Dham yatra.",
+    "bestVisitTime": "May to June, September to October",
+    "popularityScore": 93,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Badrinath_Temple.jpg/1200px-Badrinath_Temple.jpg",
+    "timings": "4:30 AM – 9:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "delhi-qutub-minar",
+    "name": "Qutub Minar",
+    "state": "Delhi",
+    "district": "New Delhi",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "A UNESCO World Heritage Site — the world's tallest brick minaret at 73m, built in 1193. Surrounded by ruins of the first city of Delhi.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 89,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Qtub_minar.jpg/800px-Qtub_minar.jpg",
+    "timings": "7:00 AM – 5:00 PM",
+    "entryFee": "₹35 (Indian), ₹550 (Foreign)"
+  },
+  {
+    "id": "delhi-humayun-tomb",
+    "name": "Humayun's Tomb",
+    "state": "Delhi",
+    "district": "New Delhi",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "A UNESCO World Heritage Site and the first garden-tomb on the Indian subcontinent, inspiring later Mughal architecture including the Taj Mahal.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 86,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Humayun%27s_Tomb_WHS_Delhi.jpg/1200px-Humayun%27s_Tomb_WHS_Delhi.jpg",
+    "timings": "Sunrise to Sunset",
+    "entryFee": "₹35 (Indian), ₹550 (Foreign)"
+  },
+  {
+    "id": "punjab-wagah-border",
+    "name": "Wagah Border Ceremony",
+    "state": "Punjab",
+    "district": "Amritsar",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "The famous daily flag-lowering ceremony at the India-Pakistan border — a high-energy spectacle of military pomp and patriotism.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 86,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Wagah_Border_Ceremony.jpg/1200px-Wagah_Border_Ceremony.jpg",
+    "timings": "Sunset (1 hour before)",
+    "entryFee": "Free"
+  },
+  {
+    "id": "punjab-jallianwala-bagh",
+    "name": "Jallianwala Bagh",
+    "state": "Punjab",
+    "district": "Amritsar",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "A historic public garden and memorial of the 1919 Amritsar massacre. The bullet marks on the walls stand as a stark reminder of colonial brutality.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 84,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Jallianwala_Bagh_03.jpg/1200px-Jallianwala_Bagh_03.jpg",
+    "timings": "6:30 AM – 7:30 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "jk-srinagar-dal-lake",
+    "name": "Dal Lake Srinagar",
+    "state": "Jammu & Kashmir",
+    "district": "Srinagar",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Iconic shikara rides on the serene Dal Lake surrounded by Mughal gardens, floating gardens and snow-capped Zabarvan mountains.",
+    "bestVisitTime": "April to October",
+    "popularityScore": 95,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Dal_Lake_Srinagar.jpg/1200px-Dal_Lake_Srinagar.jpg",
+    "timings": "All day",
+    "entryFee": "Free (Shikara ₹300)"
+  },
+  {
+    "id": "jk-gulmarg-gondola",
+    "name": "Gulmarg Gondola",
+    "state": "Jammu & Kashmir",
+    "district": "Gulmarg",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "One of the world's highest operating cable cars at 4200m. World-class skiing destination with breathtaking Himalayan panoramas.",
+    "bestVisitTime": "December to March (skiing), May to September (trekking)",
+    "popularityScore": 92,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Gulmarg_Kashmir.jpg/1200px-Gulmarg_Kashmir.jpg",
+    "timings": "10:00 AM – 5:00 PM",
+    "entryFee": "₹900 (Phase 1), ₹1400 (Phase 2)"
+  },
+  {
+    "id": "jk-pahalgam-betaab",
+    "name": "Betaab Valley Pahalgam",
+    "state": "Jammu & Kashmir",
+    "district": "Pahalgam",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "A picture-perfect valley with lush meadows, crystal streams and snow peaks. Starting point for the holy Amarnath Yatra pilgrimage.",
+    "bestVisitTime": "May to October",
+    "popularityScore": 88,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Betaab_Valley.jpg/1200px-Betaab_Valley.jpg",
+    "timings": "All day",
+    "entryFee": "₹50"
+  },
+  {
+    "id": "jk-sonmarg",
+    "name": "Sonmarg Valley",
+    "state": "Jammu & Kashmir",
+    "district": "Sonmarg",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "The \"Meadow of Gold\" is a high-altitude valley surrounded by glaciers, offering pony rides to Thajiwas Glacier and river trout fishing.",
+    "bestVisitTime": "May to October",
+    "popularityScore": 87,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Sonamarg_valley.jpg/1200px-Sonamarg_valley.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "haryana-kurukshetra",
+    "name": "Brahma Sarovar Kurukshetra",
+    "state": "Haryana",
+    "district": "Kurukshetra",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "A massive sacred tank believed to be one of the largest man-made tanks in the world, associated with Mahabharata and solar eclipse bathing rituals.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 78,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Brahma_Sarovar_Kurukshetra.jpg/1200px-Brahma_Sarovar_Kurukshetra.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "tn-madurai-meenakshi",
+    "name": "Meenakshi Amman Temple",
+    "state": "Tamil Nadu",
+    "district": "Madurai",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "One of India's greatest temples, a 17th-century Dravidian masterpiece with 14 gopurams and over 33,000 sculptures. A UNESCO tentative list site.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 96,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Madurai_Meenakshi_Amman_Temple.jpg/1200px-Madurai_Meenakshi_Amman_Temple.jpg",
+    "timings": "5:00 AM – 12:30 PM, 4:00 PM – 10:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "tn-thanjavur-brihadeeswarar",
+    "name": "Brihadeeswarar Temple Thanjavur",
+    "state": "Tamil Nadu",
+    "district": "Thanjavur",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "A UNESCO World Heritage Site, this 11th-century Chola masterpiece features a 66m vimana tower and is considered one of the finest examples of Dravidian architecture.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 91,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Brihadeeswara_Temple%2C_Thanjavur.jpg/1200px-Brihadeeswara_Temple%2C_Thanjavur.jpg",
+    "timings": "6:00 AM – 8:30 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "tn-rameswaram-temple",
+    "name": "Ramanathaswamy Temple",
+    "state": "Tamil Nadu",
+    "district": "Rameswaram",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "One of the 12 Jyotirlingas and an important Char Dham site on Pamban Island, famous for its magnificent 1200m corridor — the longest in the world.",
+    "bestVisitTime": "October to April",
+    "popularityScore": 90,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Ramanathaswamy_Temple_Rameshwaram.jpg/1200px-Ramanathaswamy_Temple_Rameshwaram.jpg",
+    "timings": "4:00 AM – 1:00 PM, 3:00 PM – 8:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "tn-kodaikanal-lake",
+    "name": "Kodaikanal Lake",
+    "state": "Tamil Nadu",
+    "district": "Kodaikanal",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "A star-shaped manmade lake at 2133m, surrounded by eucalyptus forests. Boating, cycling, and Bryant Park are top activities here.",
+    "bestVisitTime": "April to June, September to November",
+    "popularityScore": 83,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Kodaikanal_lake.jpg/1200px-Kodaikanal_lake.jpg",
+    "timings": "All day",
+    "entryFee": "Free (Boating ₹150)"
+  },
+  {
+    "id": "tn-kanyakumari-vivekananda",
+    "name": "Vivekananda Rock Memorial",
+    "state": "Tamil Nadu",
+    "district": "Kanyakumari",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "A memorial built on a rock island at the confluence of Bay of Bengal, Arabian Sea and Indian Ocean — the southernmost tip of mainland India.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 89,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Vivekananda_Rock_Memorial.jpg/1200px-Vivekananda_Rock_Memorial.jpg",
+    "timings": "8:00 AM – 4:00 PM",
+    "entryFee": "₹20 (Indian)"
+  },
+  {
+    "id": "tn-chidambaram-nataraja",
+    "name": "Nataraja Temple Chidambaram",
+    "state": "Tamil Nadu",
+    "district": "Chidambaram",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Famous for the cosmic dance of Shiva (Nataraja), this ancient temple is unique as the presiding deity is formless — known as Chidambara Rahasyam.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 82,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Chidambaram_Nataraja_Temple.jpg/1200px-Chidambaram_Nataraja_Temple.jpg",
+    "timings": "6:00 AM – 12:00 PM, 5:00 PM – 10:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "kar-bengaluru-lalbagh",
+    "name": "Lalbagh Botanical Garden",
+    "state": "Karnataka",
+    "district": "Bengaluru",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "A 240-acre botanical garden with a 12-million-year-old Deccan plateau rock formation, thousands of plant species, and a stunning glass house.",
+    "bestVisitTime": "Year-round",
+    "popularityScore": 82,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Lalbagh_Glass_House.jpg/1200px-Lalbagh_Glass_House.jpg",
+    "timings": "6:00 AM – 7:00 PM",
+    "entryFee": "₹20 (Indian)"
+  },
+  {
+    "id": "kar-hampi-virupaksha",
+    "name": "Hampi Virupaksha Temple",
+    "state": "Karnataka",
+    "district": "Ballari",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Spiritual"
+    ],
+    "description": "A UNESCO World Heritage Site — the magnificent ruins of Vijayanagara Empire spanning 26 sq km. The Virupaksha temple has been continuously in use since the 7th century.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 93,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Hampi_Virupaksha_Temple.jpg/1200px-Hampi_Virupaksha_Temple.jpg",
+    "timings": "6:00 AM – 6:00 PM",
+    "entryFee": "₹40 (Indian)"
+  },
+  {
+    "id": "kar-badami-caves",
+    "name": "Badami Cave Temples",
+    "state": "Karnataka",
+    "district": "Vijayapura",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Spiritual"
+    ],
+    "description": "A series of 6th–7th century rock-cut temples carved into red sandstone. Features stunning Chalukya sculptures of Vishnu, Shiva & Jain tirthankaras.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 81,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Badami_cave_temples.jpg/1200px-Badami_cave_temples.jpg",
+    "timings": "6:00 AM – 6:00 PM",
+    "entryFee": "₹25 (Indian)"
+  },
+  {
+    "id": "kar-chikkamagaluru-mullayanagiri",
+    "name": "Mullayanagiri Peak",
+    "state": "Karnataka",
+    "district": "Chikkamagaluru",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "The highest peak in Karnataka at 1930m, offering stunning panoramic views of the surrounding coffee estates and misty Western Ghats.",
+    "bestVisitTime": "September to January",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "kar-udupi-krishna-temple",
+    "name": "Udupi Sri Krishna Temple",
+    "state": "Karnataka",
+    "district": "Udupi",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Food"
+    ],
+    "description": "An 800-year-old temple famous for the unique darshan through the nine-holed window (Navagraha). Birthplace of Udupi cuisine.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 83,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Udupi_Sri_Krishna_Temple.jpg/1200px-Udupi_Sri_Krishna_Temple.jpg",
+    "timings": "5:30 AM – 8:30 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "ap-visakhapatnam-kailasagiri",
+    "name": "Kailasagiri Hill Park",
+    "state": "Andhra Pradesh",
+    "district": "Visakhapatnam",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "A hilltop park with giant Shiva-Parvati statues, a ropeway and panoramic bay views. Perfect for sunrise and sunset experiences.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 78,
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600",
+    "timings": "10:00 AM – 8:00 PM",
+    "entryFee": "₹30 (Indian)"
+  },
+  {
+    "id": "ap-araku-valley",
+    "name": "Araku Valley",
+    "state": "Andhra Pradesh",
+    "district": "Visakhapatnam",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "A scenic hill station at 910m, home to tribal communities, coffee plantations, and the Borra Caves with ancient stalactite formations.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 82,
+    "image": "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "tel-hyderabad-charminar",
+    "name": "Charminar",
+    "state": "Telangana",
+    "district": "Hyderabad",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Shopping"
+    ],
+    "description": "The iconic 1591 AD monument with four minarets that have become the symbol of Hyderabad. The surrounding Laad Bazaar is famous for bangles and pearls.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 92,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Charminar_Street.jpg/1200px-Charminar_Street.jpg",
+    "timings": "9:30 AM – 5:30 PM",
+    "entryFee": "₹25 (Indian)"
+  },
+  {
+    "id": "tel-hyderabad-hussain-sagar",
+    "name": "Hussain Sagar & Buddha Statue",
+    "state": "Telangana",
+    "district": "Hyderabad",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "A large heart-shaped lake with a 17.5-metre monolithic Buddha statue on Rock of Gibraltar island. Boat rides and a vibrant shoreline.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 83,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Hussain_Sagar_Buddha_Statue.jpg/1200px-Hussain_Sagar_Buddha_Statue.jpg",
+    "timings": "All day",
+    "entryFee": "Free (Boat ₹60)"
+  },
+  {
+    "id": "tel-warangal-fort",
+    "name": "Warangal Fort & Thousand Pillar Temple",
+    "state": "Telangana",
+    "district": "Warangal",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Spiritual"
+    ],
+    "description": "12th-century Kakatiya dynasty fort with ornate stone gateways and the intricate Thousand Pillar Temple showcasing superb Kakatiya craftsmanship.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 78,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Warangal_Fort.jpg/1200px-Warangal_Fort.jpg",
+    "timings": "9:00 AM – 5:00 PM",
+    "entryFee": "₹25 (Indian)"
+  },
+  {
+    "id": "ker-thrissur-vadakkumnathan",
+    "name": "Vadakkumnathan Temple & Pooram",
+    "state": "Kerala",
+    "district": "Thrissur",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "Ancient Shiva temple at the heart of Kerala's cultural capital, home to the spectacular Thrissur Pooram festival with caparisoned elephants.",
+    "bestVisitTime": "April to May (Pooram), Year-round",
+    "popularityScore": 85,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Vadakkumnathan_Temple.jpg/1200px-Vadakkumnathan_Temple.jpg",
+    "timings": "4:00 AM – 10:30 AM, 5:00 PM – 8:30 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "ker-kozhikode-beach",
+    "name": "Kozhikode Beach & Mananchira",
+    "state": "Kerala",
+    "district": "Kozhikode",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Food"
+    ],
+    "description": "The historic Calicut beach where Vasco da Gama landed in 1498. Famous for sunset views and the iconic Kozhikode halwa and biryani.",
+    "bestVisitTime": "November to February",
+    "popularityScore": 78,
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "wb-kolkata-howrah-bridge",
+    "name": "Howrah Bridge & Belur Math",
+    "state": "West Bengal",
+    "district": "Kolkata",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "The iconic cantilever bridge over the Hooghly river and nearby Belur Math — the headquarters of Ramakrishna Mission blending Hindu, Christian & Islamic architecture.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 88,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Howrah_bridge_in_the_night.jpg/1200px-Howrah_bridge_in_the_night.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "wb-kolkata-victoria-memorial",
+    "name": "Victoria Memorial Kolkata",
+    "state": "West Bengal",
+    "district": "Kolkata",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "A grand white marble monument built between 1906-1921, now a museum dedicated to Queen Victoria with lush gardens and a sound-and-light show.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 90,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Victoria_Memorial_Kolkata_2011.jpg/1200px-Victoria_Memorial_Kolkata_2011.jpg",
+    "timings": "10:00 AM – 5:00 PM (Closed Monday)",
+    "entryFee": "₹30 (Indian)"
+  },
+  {
+    "id": "wb-murshidabad-hazarduari",
+    "name": "Hazarduari Palace Murshidabad",
+    "state": "West Bengal",
+    "district": "Murshidabad",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "A palatial 19th-century museum with 1000 real and fake doors, housing Mughal weapons, portraits, and the largest chandelier collection in Asia.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 78,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Hazarduari_Palace.jpg/1200px-Hazarduari_Palace.jpg",
+    "timings": "10:00 AM – 5:00 PM",
+    "entryFee": "₹10 (Indian)"
+  },
+  {
+    "id": "odi-bhubaneswar-lingaraj",
+    "name": "Lingaraj Temple Bhubaneswar",
+    "state": "Odisha",
+    "district": "Bhubaneswar",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "The oldest and largest temple in Bhubaneswar, this 11th-century Kalinga architecture marvel dedicated to Shiva is one of India's most sacred temples.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 85,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Lingaraj_temple.jpg/1200px-Lingaraj_temple.jpg",
+    "timings": "6:00 AM – 9:00 PM",
+    "entryFee": "Free (Hindus only)"
+  },
+  {
+    "id": "odi-chilika-lake",
+    "name": "Chilika Lake Bird Sanctuary",
+    "state": "Odisha",
+    "district": "Chilika",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Asia's largest brackish lagoon, hosting over a million migratory birds including flamingos. Home to the endangered Irrawaddy dolphin.",
+    "bestVisitTime": "November to January",
+    "popularityScore": 83,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Chilika_lake_birds.jpg/1200px-Chilika_lake_birds.jpg",
+    "timings": "All day",
+    "entryFee": "₹50 (Boat)"
+  },
+  {
+    "id": "bih-nalanda-university",
+    "name": "Nalanda Archaeological Museum",
+    "state": "Bihar",
+    "district": "Nalanda",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Ruins of the great Nalanda University — the ancient world's greatest learning centre (5th–12th century) that attracted scholars from across Asia.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 84,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Nalanda_University_ruins.jpg/1200px-Nalanda_University_ruins.jpg",
+    "timings": "9:00 AM – 5:00 PM",
+    "entryFee": "₹25 (Indian)"
+  },
+  {
+    "id": "bih-patna-golghar",
+    "name": "Golghar Patna",
+    "state": "Bihar",
+    "district": "Patna",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "A 29-metre beehive-shaped British granary from 1786 with a double spiral staircase offering panoramic views of Patna and the Ganges.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 72,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golghar_Patna.jpg/1200px-Golghar_Patna.jpg",
+    "timings": "9:00 AM – 5:00 PM",
+    "entryFee": "₹5 (Indian)"
+  },
+  {
+    "id": "jha-ranchi-hundru-falls",
+    "name": "Hundru Falls Ranchi",
+    "state": "Jharkhand",
+    "district": "Ranchi",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "A spectacular 98-metre waterfall on the river Subarnarekha surrounded by dense forest, best visited after the monsoon when the cascade is at full force.",
+    "bestVisitTime": "July to December",
+    "popularityScore": 75,
+    "image": "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600",
+    "timings": "8:00 AM – 5:00 PM",
+    "entryFee": "₹20 (Indian)"
+  },
+  {
+    "id": "jha-deoghar-baidyanath",
+    "name": "Baidyanath Dham Deoghar",
+    "state": "Jharkhand",
+    "district": "Deoghar",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "One of the 12 Jyotirlingas, this sacred Shiva temple is a major pilgrimage destination. The Shravani Mela draws millions of devotees annually.",
+    "bestVisitTime": "July to August (Shravan), October to March",
+    "popularityScore": 85,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Baidyanath_Temple.jpg/800px-Baidyanath_Temple.jpg",
+    "timings": "4:00 AM – 3:30 PM, 6:00 PM – 9:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "asm-guwahati-kamakhya",
+    "name": "Kamakhya Temple Guwahati",
+    "state": "Assam",
+    "district": "Guwahati",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "One of the most powerful Shakti Peethas perched atop Nilachal Hill. The Ambubachi Mela festival draws thousands of pilgrims every June.",
+    "bestVisitTime": "October to April",
+    "popularityScore": 88,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Kamakhya_Temple_Guwahati.jpg/1200px-Kamakhya_Temple_Guwahati.jpg",
+    "timings": "5:30 AM – 10:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "asm-majuli-island",
+    "name": "Majuli River Island",
+    "state": "Assam",
+    "district": "Jorhat",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "The world's largest river island on the Brahmaputra, home to Neo-Vaishnavite satras (monasteries), rare birds and a unique Mising tribal culture.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "goa-calangute-beach",
+    "name": "Calangute Beach",
+    "state": "Goa",
+    "district": "North Goa",
+    "category": "Nature",
+    "interests": [
+      "Adventure",
+      "Fun & Entertainment",
+      "Nature"
+    ],
+    "description": "The \"Queen of Beaches\" — Goa's most popular beach with water sports, beach shacks, nightlife and the vibrant Saturday Night Market nearby.",
+    "bestVisitTime": "November to February",
+    "popularityScore": 90,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Goa_Calangute_Beach.jpg/1200px-Goa_Calangute_Beach.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "goa-basilica-sants",
+    "name": "Basilica of Bom Jesus Old Goa",
+    "state": "Goa",
+    "district": "North Goa",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "A UNESCO World Heritage Site and one of the best examples of Baroque architecture in India, housing the mortal remains of St. Francis Xavier.",
+    "bestVisitTime": "November to February",
+    "popularityScore": 86,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Basilica_of_Bom_Jesus.jpg/1200px-Basilica_of_Bom_Jesus.jpg",
+    "timings": "9:00 AM – 6:30 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "guj-ahmedabad-sabarmati",
+    "name": "Sabarmati Ashram Ahmedabad",
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Gandhi's home for 13 years and the spiritual centre of India's independence movement. The museum preserves photographs, letters and personal belongings.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 86,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Sabarmati_Ashram.jpg/1200px-Sabarmati_Ashram.jpg",
+    "timings": "8:30 AM – 6:30 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "guj-gir-forest",
+    "name": "Gir National Park",
+    "state": "Gujarat",
+    "district": "Gir Somnath",
+    "category": "Wildlife",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "The only home of the Asiatic lion in the world. Gir's dry deciduous forests also host leopards, hyenas and over 300 bird species.",
+    "bestVisitTime": "December to April",
+    "popularityScore": 91,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Asiatic_lion.jpg/1200px-Asiatic_lion.jpg",
+    "timings": "6:00 AM – 9:00 AM, 3:00 PM – 6:00 PM",
+    "entryFee": "₹75 + Safari"
+  },
+  {
+    "id": "guj-somnath-temple",
+    "name": "Somnath Temple",
+    "state": "Gujarat",
+    "district": "Somnath",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "The first of the 12 Jyotirlingas, this magnificently reconstructed temple on the shores of the Arabian Sea has a legendary history of multiple destructions and rebuildings.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 90,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Somnath_temple.jpg/1200px-Somnath_temple.jpg",
+    "timings": "6:00 AM – 9:30 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "mah-pune-shaniwar-wada",
+    "name": "Shaniwar Wada Pune",
+    "state": "Maharashtra",
+    "district": "Pune",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "A 1732 fortification palace of the Peshwa rulers of the Maratha Empire, known for its grand Dilli Darwaza gate and haunting history.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 82,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Shaniwar_Wada.jpg/1200px-Shaniwar_Wada.jpg",
+    "timings": "8:00 AM – 6:30 PM",
+    "entryFee": "₹25 (Indian)"
+  },
+  {
+    "id": "mah-shirdi-sai-baba",
+    "name": "Shirdi Sai Baba Temple",
+    "state": "Maharashtra",
+    "district": "Shirdi",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "One of India's most visited pilgrimage sites, drawing over 25,000 devotees daily. The samadhi of saint Sai Baba radiates a powerful spiritual energy.",
+    "bestVisitTime": "Year-round",
+    "popularityScore": 95,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Shirdi_Sai_Baba_Temple.jpg/1200px-Shirdi_Sai_Baba_Temple.jpg",
+    "timings": "4:00 AM – 11:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "mah-lonavala-bhushi-dam",
+    "name": "Lonavala & Bhushi Dam",
+    "state": "Maharashtra",
+    "district": "Lonavala",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "A scenic hill station in the Western Ghats famous for its green valleys, waterfalls and Bhushi Dam where visitors wade in the monsoon overflow.",
+    "bestVisitTime": "June to September (monsoon), October to May",
+    "popularityScore": 83,
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "meg-shillong-elephant-falls",
+    "name": "Elephant Falls Shillong",
+    "state": "Meghalaya",
+    "district": "Shillong",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "A three-tiered waterfall cascade tumbling through dense subtropical forest on the outskirts of Shillong, one of North-East India's most scenic attractions.",
+    "bestVisitTime": "October to May",
+    "popularityScore": 79,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Elephant_Falls_Shillong.jpg/1200px-Elephant_Falls_Shillong.jpg",
+    "timings": "9:00 AM – 5:30 PM",
+    "entryFee": "₹20 (Indian)"
+  },
+  {
+    "id": "meg-dawki-umngot",
+    "name": "Dawki & Umngot River",
+    "state": "Meghalaya",
+    "district": "Jowai",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "The crystal-clear Umngot river is so transparent boats appear to float in mid-air. One of India's cleanest rivers on the India-Bangladesh border.",
+    "bestVisitTime": "November to April",
+    "popularityScore": 85,
+    "image": "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600",
+    "timings": "All day",
+    "entryFee": "Free (Boating ₹200)"
+  },
+  {
+    "id": "arp-tawang-monastery",
+    "name": "Tawang Monastery",
+    "state": "Arunachal Pradesh",
+    "district": "Tawang",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "The largest monastery in India and second largest in Asia, perched at 3048m. Founded in 1681, it houses ancient Buddhist scriptures and a 8m golden Buddha statue.",
+    "bestVisitTime": "March to October",
+    "popularityScore": 86,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Tawang_Monastery.jpg/1200px-Tawang_Monastery.jpg",
+    "timings": "9:00 AM – 5:00 PM",
+    "entryFee": "₹20 (Indian)"
+  },
+  {
+    "id": "arp-ziro-valley",
+    "name": "Ziro Valley",
+    "state": "Arunachal Pradesh",
+    "district": "Ziro",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "A UNESCO tentative World Heritage Site — a lush valley of pine-clad hills and paddy fields, home to the Apatani tribe and the famous Ziro Music Festival.",
+    "bestVisitTime": "March to October",
+    "popularityScore": 78,
+    "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "sik-pelling-Kanchenjunga",
+    "name": "Pelling Kanchenjunga View",
+    "state": "Sikkim",
+    "district": "Pelling",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Offers the most spectacular close-up views of Kanchenjunga (8586m), the world's third highest peak. The Pemayangtse Monastery and Rabdentse ruins are nearby.",
+    "bestVisitTime": "March to May, October to December",
+    "popularityScore": 83,
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600",
+    "timings": "All day",
+    "entryFee": "Free (Monastery ₹20)"
+  },
+  {
+    "id": "sik-lachung-yumthang",
+    "name": "Yumthang Valley Lachung",
+    "state": "Sikkim",
+    "district": "Lachung",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "The \"Valley of Flowers of Sikkim\" at 3564m — a stunning alpine meadow blanketed with primulas and rhododendrons, set against snow-capped Himalayan peaks.",
+    "bestVisitTime": "Mid-April to June",
+    "popularityScore": 85,
+    "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600",
+    "timings": "All day",
+    "entryFee": "₹200 (Permit)"
+  },
+  {
+    "id": "man-imphal-loktak-lake",
+    "name": "Loktak Lake & Sendra Island",
+    "state": "Manipur",
+    "district": "Imphal",
+    "category": "Nature",
+    "interests": [
+      "Nature"
+    ],
+    "description": "The largest freshwater lake in Northeast India, famous for its unique floating phumdis (biomass islands) and the endangered Sangai deer.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 78,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Loktak_lake.jpg/1200px-Loktak_lake.jpg",
+    "timings": "All day",
+    "entryFee": "₹20 (Indian)"
+  },
+  {
+    "id": "nag-kohima-hornbill",
+    "name": "Hornbill Festival Kohima",
+    "state": "Nagaland",
+    "district": "Kohima",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Food"
+    ],
+    "description": "The \"festival of festivals\" held every December — a spectacular display of Naga tribal culture, folk dances, crafts, music and indigenous cuisine.",
+    "bestVisitTime": "December 1–10",
+    "popularityScore": 84,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Hornbill_festival_Nagaland.jpg/1200px-Hornbill_festival_Nagaland.jpg",
+    "timings": "9:00 AM – 5:00 PM (During festival)",
+    "entryFee": "₹50 (Indian)"
+  },
+  {
+    "id": "tri-agartala-ujjayanta",
+    "name": "Ujjayanta Palace Agartala",
+    "state": "Tripura",
+    "district": "Agartala",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "A magnificent 1901 white marble palace of the Manikya kings, now a state museum housing exquisite collections of royal artefacts, sculptures and coins.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 74,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Ujjayanta_Palace.jpg/1200px-Ujjayanta_Palace.jpg",
+    "timings": "10:00 AM – 5:00 PM (Closed Monday)",
+    "entryFee": "₹10 (Indian)"
+  },
+  {
+    "id": "miz-aizawl-vantawng-falls",
+    "name": "Vantawng Falls Aizawl",
+    "state": "Mizoram",
+    "district": "Aizawl",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "The tallest waterfall in Mizoram at 229m, surrounded by lush bamboo forests, accessible via a scenic trek through Mizoram's forested hills.",
+    "bestVisitTime": "September to December",
+    "popularityScore": 72,
+    "image": "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "mp-bhopal-bhojpur-temple",
+    "name": "Bhojeshwar Temple Bhopal",
+    "state": "Madhya Pradesh",
+    "district": "Bhopal",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "A massive unfinished 11th-century Paramara temple with the largest Shiva lingam in the world carved from a single rock at 7.5m height.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 76,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Bhojpur_temple.jpg/1200px-Bhojpur_temple.jpg",
+    "timings": "Sunrise to Sunset",
+    "entryFee": "₹25 (Indian)"
+  },
+  {
+    "id": "mp-orchha-cenotaphs",
+    "name": "Orchha Cenotaphs & Ram Raja Temple",
+    "state": "Madhya Pradesh",
+    "district": "Orchha",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Spiritual"
+    ],
+    "description": "A riverside medieval city with palace complexes, decorated cenotaphs, and the unique Ram Raja Temple where Lord Ram is worshipped as a king.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 83,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Orchha_cenotaphs.jpg/1200px-Orchha_cenotaphs.jpg",
+    "timings": "6:00 AM – 6:00 PM",
+    "entryFee": "₹25 (Indian)"
+  },
+  {
+    "id": "mp-pachmarhi-bee-falls",
+    "name": "Pachmarhi Hill Station",
+    "state": "Madhya Pradesh",
+    "district": "Pachmarhi",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "The \"Queen of Satpura\" and MP's only hill station at 1067m, offering Bee Falls, Jata Shankar cave, Pandav Caves and dense Satpura Tiger Reserve.",
+    "bestVisitTime": "October to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600",
+    "timings": "All day",
+    "entryFee": "₹40 (Park entry)"
+  },
+  {
+    "id": "mp-kanha-tiger",
+    "name": "Kanha National Park",
+    "state": "Madhya Pradesh",
+    "district": "Kanha",
+    "category": "Wildlife",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "The inspiration for Rudyard Kipling's Jungle Book. Kanha has one of India's highest densities of tigers and a successful barasingha (swamp deer) conservation story.",
+    "bestVisitTime": "October to June",
+    "popularityScore": 88,
+    "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600",
+    "timings": "6:00 AM – 11:00 AM, 3:00 PM – 6:00 PM",
+    "entryFee": "₹200 + Safari"
+  },
+  {
+    "id": "chh-jagdalpur-chitrakote",
+    "name": "Chitrakote Falls Bastar",
+    "state": "Chhattisgarh",
+    "district": "Jagdalpur",
+    "category": "Nature",
+    "interests": [
+      "Nature"
+    ],
+    "description": "The \"Niagara of India\" — a 90m wide horseshoe-shaped waterfall on the Indravati river, at its most dramatic during the monsoon season.",
+    "bestVisitTime": "July to January",
+    "popularityScore": 77,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Chitrakote_Falls.jpg/1200px-Chitrakote_Falls.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "chh-raipur-purkhouti",
+    "name": "Purkhouti Muktangan Raipur",
+    "state": "Chhattisgarh",
+    "district": "Raipur",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "An open-air museum showcasing Chhattisgarh's tribal culture, crafts, folklore, and natural heritage through life-sized dioramas and exhibits.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 68,
+    "image": "https://images.unsplash.com/photo-1583420049917-e6e9e3de8f3d?w=600",
+    "timings": "9:00 AM – 7:00 PM",
+    "entryFee": "₹15 (Indian)"
+  },
+  {
+    "id": "lad-pangong-lake",
+    "name": "Pangong Tso Lake",
+    "state": "Ladakh",
+    "district": "Pangong",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "The iconic 134km-long high-altitude brackish lake stretching from India to Tibet at 4350m. Made world-famous by the film 3 Idiots.",
+    "bestVisitTime": "May to September",
+    "popularityScore": 94,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Pangong_lake.jpg/1200px-Pangong_lake.jpg",
+    "timings": "All day",
+    "entryFee": "₹400 (Permit)"
+  },
+  {
+    "id": "lad-tso-moriri",
+    "name": "Tso Moriri Lake",
+    "state": "Ladakh",
+    "district": "Tso Moriri",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "A remote Ramsar wetland at 4600m surrounded by 6000m peaks. Home to the endangered Kiang (Tibetan wild ass) and Black-necked Crane.",
+    "bestVisitTime": "June to September",
+    "popularityScore": 82,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Tso_Moriri_lake.jpg/1200px-Tso_Moriri_lake.jpg",
+    "timings": "All day",
+    "entryFee": "₹400 (Permit)"
+  },
+  {
+    "id": "lad-nubra-sand-dunes",
+    "name": "Nubra Valley Sand Dunes & Bactrian Camels",
+    "state": "Ladakh",
+    "district": "Nubra",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "A surreal cold desert with sand dunes, double-humped Bactrian camels and the Diskit and Hunder monasteries — reached via the world's highest motorable pass, Khardung La.",
+    "bestVisitTime": "June to September",
+    "popularityScore": 88,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Nubra_Valley_dunes.jpg/1200px-Nubra_Valley_dunes.jpg",
+    "timings": "All day",
+    "entryFee": "₹400 (Permit)"
+  },
+  {
+    "id": "tn-ooty-nilgiri-railway",
+    "name": "Nilgiri Mountain Railway",
+    "state": "Tamil Nadu",
+    "district": "Ooty",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "A UNESCO World Heritage Site toy train climbing from Mettupalayam to Ooty through 16 tunnels and 250 bridges via lush tea gardens and misty Nilgiri forests.",
+    "bestVisitTime": "April to June, September to November",
+    "popularityScore": 89,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Nilgiri_Mountain_Railway.jpg/1200px-Nilgiri_Mountain_Railway.jpg",
+    "timings": "Departure times vary",
+    "entryFee": "₹10–₹45 (Indian)"
+  },
+  {
+    "id": "tn-mahabalipuram-shore-temple",
+    "name": "Shore Temple Mahabalipuram",
+    "state": "Tamil Nadu",
+    "district": "Mahabalipuram",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment",
+      "Spiritual"
+    ],
+    "description": "A UNESCO World Heritage 7th-century Pallava temple complex of carved rock rathas and monolithic panels on the Bay of Bengal shore.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 87,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Mahabalipuram_Shore_Temple.jpg/1200px-Mahabalipuram_Shore_Temple.jpg",
+    "timings": "6:00 AM – 6:00 PM",
+    "entryFee": "₹40 (Indian)"
+  },
+  {
+    "id": "raj-pushkar-lake",
+    "name": "Pushkar Lake & Brahma Temple",
+    "state": "Rajasthan",
+    "district": "Pushkar",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "One of the world's few Brahma temples on the sacred Pushkar lake. The annual Pushkar Camel Fair draws thousands from around the globe.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 86,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Pushkar_Lake.jpg/1200px-Pushkar_Lake.jpg",
+    "timings": "All day",
+    "entryFee": "Free"
+  },
+  {
+    "id": "raj-bharatpur-keoladeo",
+    "name": "Keoladeo Bird Sanctuary Bharatpur",
+    "state": "Rajasthan",
+    "district": "Bharatpur",
+    "category": "Wildlife",
+    "interests": [
+      "Nature"
+    ],
+    "description": "A UNESCO World Heritage Site and one of the world's most important bird breeding and feeding grounds, hosting over 375 species including the Siberian crane.",
+    "bestVisitTime": "October to February",
+    "popularityScore": 82,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Keoladeo_Ghana.jpg/1200px-Keoladeo_Ghana.jpg",
+    "timings": "6:00 AM – 6:00 PM",
+    "entryFee": "₹75 (Indian)"
+  },
+  {
+    "id": "hp-shimla-jakhu-temple",
+    "name": "Jakhu Temple & Mall Road Shimla",
+    "state": "Himachal Pradesh",
+    "district": "Shimla",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "An ancient Hanuman temple at 2455m with panoramic Himalayan views. The famous Mall Road below is lined with colonial-era architecture, shops and cafes.",
+    "bestVisitTime": "March to June, September to December",
+    "popularityScore": 82,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Jakhu_Temple.jpg/1200px-Jakhu_Temple.jpg",
+    "timings": "6:00 AM – 8:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "ker-munnar-tea-gardens",
+    "name": "Munnar Tea Gardens & Eravikulam",
+    "state": "Kerala",
+    "district": "Munnar",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Endless rolling emerald tea estates at 1600m, home to the endangered Nilgiri Tahr. Mattupetty Dam, Echo Point and Top Station offer stunning highland vistas.",
+    "bestVisitTime": "September to March",
+    "popularityScore": 90,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Munnar_Tea_Plantation.jpg/1200px-Munnar_Tea_Plantation.jpg",
+    "timings": "All day",
+    "entryFee": "Free (Eravikulam ₹120)"
+  },
+  {
+    "id": "ker-wayanad-edakkal-caves",
+    "name": "Edakkal Caves Wayanad",
+    "state": "Kerala",
+    "district": "Wayanad",
+    "category": "Heritage",
+    "interests": [
+      "Adventure",
+      "Fun & Entertainment"
+    ],
+    "description": "Enigmatic prehistoric caves with Neolithic pictorial writings dating back 6000 years, accessible via a scenic trek through Ambukuthi forest.",
+    "bestVisitTime": "October to May",
+    "popularityScore": 78,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Edakkal_Caves.jpg/1200px-Edakkal_Caves.jpg",
+    "timings": "9:00 AM – 4:00 PM",
+    "entryFee": "₹30 (Indian)"
+  },
+  {
+    "id": "odi-puri-jagannath",
+    "name": "Jagannath Temple Puri",
+    "state": "Odisha",
+    "district": "Puri",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "One of the four Char Dhams and Vaishnavism's holiest site. The annual Rath Yatra chariot festival draws over a million devotees — one of the world's largest religious processions.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 95,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Puri_Jagannath_Temple.jpg/1200px-Puri_Jagannath_Temple.jpg",
+    "timings": "5:00 AM – 10:00 PM (Hindus only)",
+    "entryFee": "Free"
+  },
+  {
+    "id": "guj-kutch-rann",
+    "name": "Rann of Kutch",
+    "state": "Gujarat",
+    "district": "Kutch",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "The world's largest salt desert — a vast white expanse transforming into a surreal moonscape at night. The Rann Utsav festival in winter is a spectacular cultural celebration.",
+    "bestVisitTime": "November to February",
+    "popularityScore": 90,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Rann_of_Kutch.jpg/1200px-Rann_of_Kutch.jpg",
+    "timings": "All day",
+    "entryFee": "₹100 (Permit during Utsav)"
+  },
+  {
+    "id": "guj-dwarka-dwarkadhish",
+    "name": "Dwarkadhish Temple Dwarka",
+    "state": "Gujarat",
+    "district": "Dwarka",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "One of the four sacred Char Dhams of Hinduism and the legendary kingdom of Lord Krishna. The 5-storeyed 72-pillar temple towers 78m above the Gomti River.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 88,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Dwarkadhish_Temple.jpg/1200px-Dwarkadhish_Temple.jpg",
+    "timings": "6:30 AM – 1:00 PM, 5:00 PM – 9:30 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "tn-chennai-marina-beach",
+    "name": "Marina Beach",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Nature",
+    "interests": [
+      "Nature"
+    ],
+    "description": "One of the longest urban beaches in the world, ideal for sunrise and evening walks.",
+    "bestVisitTime": "Sunrise/Evening",
+    "popularityScore": 92,
+    "image": "https://example.com/marina_beach.jpg",
+    "timings": "Best during Sunrise/Evening",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-elliot-s-beach-besant-nagar-beach",
+    "name": "Elliot's Beach (Besant Nagar Beach)",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Nature",
+    "interests": [
+      "Nature"
+    ],
+    "description": "A calm and less crowded beach known for peaceful evenings.",
+    "bestVisitTime": "Evening",
+    "popularityScore": 90,
+    "image": "https://example.com/elliots_beach.jpg",
+    "timings": "Best during Evening",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-fort-st-george",
+    "name": "Fort St. George",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Historic British-era fort built in 1644, now housing a museum.",
+    "bestVisitTime": "Morning",
+    "popularityScore": 90,
+    "image": "https://example.com/fort_st_george.jpg",
+    "timings": "Best during Morning",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-kapaleeshwarar-temple",
+    "name": "Kapaleeshwarar Temple",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Ancient Dravidian-style temple dedicated to Lord Shiva.",
+    "bestVisitTime": "Early Morning",
+    "popularityScore": 94,
+    "image": "https://example.com/kapaleeshwarar.jpg",
+    "timings": "Best during Early Morning",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-parthasarathy-temple",
+    "name": "Parthasarathy Temple",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "8th-century temple dedicated to Lord Krishna in Triplicane.",
+    "bestVisitTime": "Morning",
+    "popularityScore": 92,
+    "image": "https://example.com/parthasarathy.jpg",
+    "timings": "Best during Morning",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-san-thome-basilica",
+    "name": "San Thome Basilica",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "Neo-Gothic church built over the tomb of St. Thomas.",
+    "bestVisitTime": "Morning",
+    "popularityScore": 92,
+    "image": "https://example.com/santhome.jpg",
+    "timings": "Best during Morning",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-guindy-national-park",
+    "name": "Guindy National Park",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Nature",
+    "interests": [
+      "Nature"
+    ],
+    "description": "National park within the city, home to deer and blackbucks.",
+    "bestVisitTime": "Morning",
+    "popularityScore": 86,
+    "image": "https://example.com/guindy.jpg",
+    "timings": "Best during Morning",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-arignar-anna-zoological-park-vandalur-zoo",
+    "name": "Arignar Anna Zoological Park (Vandalur Zoo)",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "One of India's largest zoological parks.",
+    "bestVisitTime": "Morning",
+    "popularityScore": 88,
+    "image": "https://example.com/vandalur.jpg",
+    "timings": "Best during Morning",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-vivekananda-house",
+    "name": "Vivekananda House",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Museum dedicated to Swami Vivekananda.",
+    "bestVisitTime": "Afternoon",
+    "popularityScore": 84,
+    "image": "https://example.com/vivekananda.jpg",
+    "timings": "Best during Afternoon",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-government-museum-chennai",
+    "name": "Government Museum Chennai",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "One of India's oldest museums with rich archaeological collections.",
+    "bestVisitTime": "Morning",
+    "popularityScore": 90,
+    "image": "https://example.com/museum.jpg",
+    "timings": "Best during Morning",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-dakshinachitra",
+    "name": "DakshinaChitra",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Culture",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Living history museum showcasing South Indian culture.",
+    "bestVisitTime": "Morning",
+    "popularityScore": 90,
+    "image": "https://example.com/dakshinachitra.jpg",
+    "timings": "Best during Morning",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-birla-planetarium",
+    "name": "Birla Planetarium",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular planetarium offering astronomy shows.",
+    "bestVisitTime": "Afternoon",
+    "popularityScore": 86,
+    "image": "https://example.com/birla.jpg",
+    "timings": "Best during Afternoon",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-semmozhi-poonga",
+    "name": "Semmozhi Poonga",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Nature",
+    "interests": [
+      "Nature"
+    ],
+    "description": "Beautiful botanical garden in the heart of the city.",
+    "bestVisitTime": "Morning/Evening",
+    "popularityScore": 84,
+    "image": "https://example.com/semmozhi.jpg",
+    "timings": "Best during Morning/Evening",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-muttukadu-boat-house",
+    "name": "Muttukadu Boat House",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Adventure",
+    "interests": [
+      "Adventure"
+    ],
+    "description": "Popular water sports and boating destination near ECR.",
+    "bestVisitTime": "Evening",
+    "popularityScore": 86,
+    "image": "https://example.com/muttukadu.jpg",
+    "timings": "Best during Evening",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-vgp-universal-kingdom",
+    "name": "VGP Universal Kingdom",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular amusement park with rides and attractions.",
+    "bestVisitTime": "Full Day",
+    "popularityScore": 82,
+    "image": "https://example.com/vgp.jpg",
+    "timings": "Best during Full Day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-queensland-amusement-park",
+    "name": "Queensland Amusement Park",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Entertainment",
+    "interests": [
+      "Adventure",
+      "Fun & Entertainment"
+    ],
+    "description": "Fun-filled theme park located on Chennai-Bangalore highway.",
+    "bestVisitTime": "Full Day",
+    "popularityScore": 80,
+    "image": "https://example.com/queensland.jpg",
+    "timings": "Best during Full Day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-ashtalakshmi-temple",
+    "name": "Ashtalakshmi Temple",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Nature"
+    ],
+    "description": "Temple dedicated to Goddess Lakshmi near Elliot's Beach.",
+    "bestVisitTime": "Morning/Evening",
+    "popularityScore": 90,
+    "image": "https://example.com/ashtalakshmi.jpg",
+    "timings": "Best during Morning/Evening",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-thousand-lights-mosque",
+    "name": "Thousand Lights Mosque",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "Historic mosque known for its beautiful domes.",
+    "bestVisitTime": "Morning",
+    "popularityScore": 88,
+    "image": "https://example.com/thousand_lights.jpg",
+    "timings": "Best during Morning",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-pulicat-lake",
+    "name": "Pulicat Lake",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Nature",
+    "interests": [
+      "Nature"
+    ],
+    "description": "Second largest brackish water lake in India.",
+    "bestVisitTime": "Morning",
+    "popularityScore": 86,
+    "image": "https://example.com/pulicat.jpg",
+    "timings": "Best during Morning",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tn-chennai-broken-bridge",
+    "name": "Broken Bridge",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "category": "Nature",
+    "interests": [
+      "Nature"
+    ],
+    "description": "Popular sunset photography spot near Besant Nagar.",
+    "bestVisitTime": "Sunset",
+    "popularityScore": 84,
+    "image": "https://example.com/broken_bridge.jpg",
+    "timings": "Best during Sunset",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "hr-panchkula-morni-hills",
+    "name": "Morni Hills",
+    "state": "Haryana",
+    "district": "Panchkula",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "Prime adventure destination in Haryana in the Shivalik hills, known for scenic viewpoints, Tikkar Tal trails, kayaking, camping and rock climbing.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 88,
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600",
+    "timings": "Open all day",
+    "entryFee": "Free (activity charges extra)"
+  },
+  {
+    "id": "hr-panchkula-tikkar-tal",
+    "name": "Tikkar Tal",
+    "state": "Haryana",
+    "district": "Panchkula",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "Twin lakes near Morni Hills popular for water sports, kayaking and nature trekking.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 82,
+    "image": "https://images.unsplash.com/photo-1472396961693-142e6e269027?w=600",
+    "timings": "8:00 AM - 6:00 PM",
+    "entryFee": "Varies by activity"
+  },
+  {
+    "id": "hr-gurugram-damdama-lake",
+    "name": "Damdama Lake",
+    "state": "Haryana",
+    "district": "Gurugram",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "A major adventure hub offering boating, trekking, rock climbing and outdoor camps near Gurugram.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 84,
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600",
+    "timings": "8:00 AM - 6:00 PM",
+    "entryFee": "Free-Rs500"
+  },
+  {
+    "id": "hr-kurukshetra-jyotisar",
+    "name": "Jyotisar",
+    "state": "Haryana",
+    "district": "Kurukshetra",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual",
+      "Fun & Entertainment"
+    ],
+    "description": "Revered site where Lord Krishna is believed to have delivered the Bhagavad Gita to Arjuna, marked by an ancient banyan tree.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 89,
+    "image": "https://images.unsplash.com/photo-1598091383021-15ddea10925d?w=600",
+    "timings": "6:00 AM - 8:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "hr-panchkula-mansa-devi",
+    "name": "Mata Mansa Devi Temple",
+    "state": "Haryana",
+    "district": "Panchkula",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Famous shrine of Goddess Mansa Devi located in the Shivalik foothills, with high footfall during Navratri.",
+    "bestVisitTime": "Morning/Evening",
+    "popularityScore": 87,
+    "image": "https://images.unsplash.com/photo-1640949334124-12d1b9e2fbb5?w=600",
+    "timings": "5:00 AM - 10:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "hr-gurugram-sheetla-mata-mandir",
+    "name": "Sheetla Mata Mandir",
+    "state": "Haryana",
+    "district": "Gurugram",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Ancient temple in Gurugram, especially vibrant during Navratri celebrations.",
+    "bestVisitTime": "Morning/Evening",
+    "popularityScore": 84,
+    "image": "https://images.unsplash.com/photo-1598091383021-15ddea10925d?w=600",
+    "timings": "5:00 AM - 9:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "hr-gurugram-sultanpur-national-park",
+    "name": "Sultanpur National Park",
+    "state": "Haryana",
+    "district": "Gurugram",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Ramsar wetland famous for migratory birds from Europe and Siberia; one of North India's top birdwatching sites.",
+    "bestVisitTime": "November to February",
+    "popularityScore": 90,
+    "image": "https://images.unsplash.com/photo-1444464666168-49d633b86797?w=600",
+    "timings": "7:00 AM - 4:30 PM",
+    "entryFee": "Rs5-Rs40"
+  },
+  {
+    "id": "hr-yamunanagar-kalesar-national-park",
+    "name": "Kalesar National Park",
+    "state": "Haryana",
+    "district": "Yamunanagar",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Dense sal forests with wildlife like leopard, sambar and chital; ecologically linked to Rajaji landscape.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 83,
+    "image": "https://images.unsplash.com/photo-1470115636492-6d2b56f9146d?w=600",
+    "timings": "6:00 AM - 6:00 PM",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "hr-jhajjar-bhindawas-wildlife-sanctuary",
+    "name": "Bhindawas Wildlife Sanctuary",
+    "state": "Haryana",
+    "district": "Jhajjar",
+    "category": "Nature",
+    "interests": [
+      "Nature"
+    ],
+    "description": "Freshwater wetland habitat with 250+ bird species, ideal for birding and photography.",
+    "bestVisitTime": "November to February",
+    "popularityScore": 81,
+    "image": "https://images.unsplash.com/photo-1501706362039-c6e80948f114?w=600",
+    "timings": "6:00 AM - 6:00 PM",
+    "entryFee": "Rs20-Rs50"
+  },
+  {
+    "id": "hr-panchkula-pinjore-gardens",
+    "name": "Pinjore Gardens",
+    "state": "Haryana",
+    "district": "Panchkula",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Historic Mughal-style terraced garden, great for picnics and leisurely evening walks.",
+    "bestVisitTime": "Evening",
+    "popularityScore": 85,
+    "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600",
+    "timings": "7:00 AM - 10:00 PM",
+    "entryFee": "Rs20-Rs30"
+  },
+  {
+    "id": "hr-sonipat-murthal-dhabas",
+    "name": "Murthal Dhabas",
+    "state": "Haryana",
+    "district": "Sonipat",
+    "category": "Food",
+    "interests": [
+      "Food",
+      "Fun & Entertainment"
+    ],
+    "description": "Iconic highway food stop on the Delhi-Chandigarh route, celebrated for tandoori parathas and North Indian comfort food.",
+    "bestVisitTime": "Breakfast/Late Night",
+    "popularityScore": 88,
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600",
+    "timings": "Open all day",
+    "entryFee": "Pay per order"
+  },
+  {
+    "id": "hr-gurugram-haryanvi-food-trail",
+    "name": "Traditional Haryanvi Food Trail",
+    "state": "Haryana",
+    "district": "Gurugram",
+    "category": "Food",
+    "interests": [
+      "Food"
+    ],
+    "description": "Taste regional dishes like Bajra Aloo Roti with ghee, Kadhi Pakora, Singri ki Sabzi and Churma at local eateries.",
+    "bestVisitTime": "Lunch/Dinner",
+    "popularityScore": 79,
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600",
+    "timings": "12:00 PM - 10:00 PM",
+    "entryFee": "Pay per order"
+  },
+  {
+    "id": "hr-gurugram-dlf-cyberhub",
+    "name": "DLF CyberHub",
+    "state": "Haryana",
+    "district": "Gurugram",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Food",
+      "Fun & Entertainment",
+      "Shopping"
+    ],
+    "description": "Premium dining and entertainment district with restaurants, cafes, bars and vibrant nightlife.",
+    "bestVisitTime": "Evening/Night",
+    "popularityScore": 91,
+    "image": "https://images.unsplash.com/photo-1527271982979-83fea3eb3582?w=600",
+    "timings": "11:00 AM - 1:00 AM",
+    "entryFee": "Free entry"
+  },
+  {
+    "id": "hr-gurugram-ambience-mall",
+    "name": "Ambience Mall",
+    "state": "Haryana",
+    "district": "Gurugram",
+    "category": "Shopping",
+    "interests": [
+      "Shopping",
+      "Fun & Entertainment",
+      "Food"
+    ],
+    "description": "Major shopping and leisure complex with international brands, cinema, gaming zones and large food court.",
+    "bestVisitTime": "Afternoon/Evening",
+    "popularityScore": 89,
+    "image": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=600",
+    "timings": "11:00 AM - 11:00 PM",
+    "entryFee": "Free entry"
+  },
+  {
+    "id": "hr-kurukshetra-handicraft-markets",
+    "name": "Local Handicraft Markets",
+    "state": "Haryana",
+    "district": "Kurukshetra",
+    "category": "Shopping",
+    "interests": [
+      "Shopping",
+      "Fun & Entertainment"
+    ],
+    "description": "Street and local artisan markets near spiritual and heritage circuits offering traditional crafts and handmade products.",
+    "bestVisitTime": "Evening",
+    "popularityScore": 77,
+    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600",
+    "timings": "10:00 AM - 9:00 PM",
+    "entryFee": "Free entry"
+  },
+  {
+    "id": "hr-gurugram-wet-n-wild",
+    "name": "Wet N Wild Water Park",
+    "state": "Haryana",
+    "district": "Gurugram",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment",
+      "Adventure"
+    ],
+    "description": "Family-focused water park in Gurugram with slides and activity pools.",
+    "bestVisitTime": "March to July",
+    "popularityScore": 75,
+    "image": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=600",
+    "timings": "10:00 AM - 6:00 PM",
+    "entryFee": "Rs500-Rs1200"
+  },
+  {
+    "id": "hr-sonipat-jurasik-park-inn",
+    "name": "Jurasik Park Inn",
+    "state": "Haryana",
+    "district": "Sonipat",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment",
+      "Adventure"
+    ],
+    "description": "Amusement and water park destination in Sonipat, popular for group outings and family fun.",
+    "bestVisitTime": "March to July",
+    "popularityScore": 78,
+    "image": "https://images.unsplash.com/photo-1566479179817-c0b5b4b4b8f8?w=600",
+    "timings": "10:00 AM - 7:00 PM",
+    "entryFee": "Rs700-Rs1500"
+  },
+  {
+    "id": "hr-gurugram-leisure-valley-park",
+    "name": "Leisure Valley Park",
+    "state": "Haryana",
+    "district": "Gurugram",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Nature",
+      "Fun & Entertainment"
+    ],
+    "description": "Urban park with open green spaces, rose gardens and a popular musical fountain show in the evening.",
+    "bestVisitTime": "Evening",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "6:00 AM - 9:00 PM",
+    "entryFee": "Free"
+  },
+  {
+    "id": "rajasthan-jaipur-hawa-mahal",
+    "name": "Hawa Mahal",
+    "state": "Rajasthan",
+    "district": "Jaipur",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Jaipur, Rajasthan featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "rajasthan-jaipur-city-palace",
+    "name": "City Palace",
+    "state": "Rajasthan",
+    "district": "Jaipur",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Jaipur, Rajasthan featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "rajasthan-jaipur-jantar-mantar",
+    "name": "Jantar Mantar",
+    "state": "Rajasthan",
+    "district": "Jaipur",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Jaipur, Rajasthan featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "rajasthan-jaipur-nahargarh-fort",
+    "name": "Nahargarh Fort",
+    "state": "Rajasthan",
+    "district": "Jaipur",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Jaipur, Rajasthan featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "rajasthan-jaipur-pushkar-lake",
+    "name": "Pushkar Lake",
+    "state": "Rajasthan",
+    "district": "Jaipur",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Jaipur, Rajasthan featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "kerala-munnar-eravikulam-np",
+    "name": "Eravikulam NP",
+    "state": "Kerala",
+    "district": "Munnar",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Munnar, Kerala featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "kerala-munnar-mattupetty-dam",
+    "name": "Mattupetty Dam",
+    "state": "Kerala",
+    "district": "Munnar",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Munnar, Kerala featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "kerala-munnar-top-station",
+    "name": "Top Station",
+    "state": "Kerala",
+    "district": "Munnar",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Munnar, Kerala featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "kerala-munnar-tea-museum",
+    "name": "Tea Museum",
+    "state": "Kerala",
+    "district": "Munnar",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Munnar, Kerala featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "kerala-munnar-attukal-waterfalls",
+    "name": "Attukal Waterfalls",
+    "state": "Kerala",
+    "district": "Munnar",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Munnar, Kerala featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "goa-north-goa-basilica-of-bom-jesus",
+    "name": "Basilica of Bom Jesus",
+    "state": "Goa",
+    "district": "North Goa",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Popular place in North Goa, Goa featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "goa-north-goa-anjuna-flea-market",
+    "name": "Anjuna Flea Market",
+    "state": "Goa",
+    "district": "North Goa",
+    "category": "Shopping",
+    "interests": [
+      "Shopping",
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in North Goa, Goa featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "goa-north-goa-panjim",
+    "name": "Panjim",
+    "state": "Goa",
+    "district": "North Goa",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in North Goa, Goa featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "himachal-pradesh-manali-solang-valley",
+    "name": "Solang Valley",
+    "state": "Himachal Pradesh",
+    "district": "Manali",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Manali, Himachal Pradesh featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "himachal-pradesh-manali-hadimba-temple",
+    "name": "Hadimba Temple",
+    "state": "Himachal Pradesh",
+    "district": "Manali",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Popular place in Manali, Himachal Pradesh featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "himachal-pradesh-manali-kasol",
+    "name": "Kasol",
+    "state": "Himachal Pradesh",
+    "district": "Manali",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Manali, Himachal Pradesh featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "himachal-pradesh-manali-beas-river",
+    "name": "Beas River",
+    "state": "Himachal Pradesh",
+    "district": "Manali",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Manali, Himachal Pradesh featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tamil-nadu-ooty-doddabetta-peak",
+    "name": "Doddabetta Peak",
+    "state": "Tamil Nadu",
+    "district": "Ooty",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Ooty, Tamil Nadu featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tamil-nadu-ooty-nilgiri-toy-train",
+    "name": "Nilgiri Toy Train",
+    "state": "Tamil Nadu",
+    "district": "Ooty",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Ooty, Tamil Nadu featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tamil-nadu-ooty-botanical-gardens",
+    "name": "Botanical Gardens",
+    "state": "Tamil Nadu",
+    "district": "Ooty",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Ooty, Tamil Nadu featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tamil-nadu-ooty-coonoor",
+    "name": "Coonoor",
+    "state": "Tamil Nadu",
+    "district": "Ooty",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Ooty, Tamil Nadu featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "tamil-nadu-ooty-ooty-lake",
+    "name": "Ooty Lake",
+    "state": "Tamil Nadu",
+    "district": "Ooty",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Ooty, Tamil Nadu featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "uttarakhand-rishikesh-laxman-jhula",
+    "name": "Laxman Jhula",
+    "state": "Uttarakhand",
+    "district": "Rishikesh",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Rishikesh, Uttarakhand featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "uttarakhand-rishikesh-triveni-ghat",
+    "name": "Triveni Ghat",
+    "state": "Uttarakhand",
+    "district": "Rishikesh",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Popular place in Rishikesh, Uttarakhand featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "uttarakhand-rishikesh-beatles-ashram",
+    "name": "Beatles Ashram",
+    "state": "Uttarakhand",
+    "district": "Rishikesh",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Rishikesh, Uttarakhand featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "uttarakhand-rishikesh-neelkanth-temple",
+    "name": "Neelkanth Temple",
+    "state": "Uttarakhand",
+    "district": "Rishikesh",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Popular place in Rishikesh, Uttarakhand featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "uttarakhand-rishikesh-ganga-rapids",
+    "name": "Ganga Rapids",
+    "state": "Uttarakhand",
+    "district": "Rishikesh",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Rishikesh, Uttarakhand featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "karnataka-coorg-abbey-falls",
+    "name": "Abbey Falls",
+    "state": "Karnataka",
+    "district": "Coorg",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Coorg, Karnataka featured in curated trip plans.",
+    "bestVisitTime": "June to September",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "karnataka-coorg-dubare-elephant-camp",
+    "name": "Dubare Elephant Camp",
+    "state": "Karnataka",
+    "district": "Coorg",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "Popular place in Coorg, Karnataka featured in curated trip plans.",
+    "bestVisitTime": "June to September",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "karnataka-coorg-namdroling-monastery",
+    "name": "Namdroling Monastery",
+    "state": "Karnataka",
+    "district": "Coorg",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Popular place in Coorg, Karnataka featured in curated trip plans.",
+    "bestVisitTime": "June to September",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "karnataka-coorg-iruppu-falls",
+    "name": "Iruppu Falls",
+    "state": "Karnataka",
+    "district": "Coorg",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Coorg, Karnataka featured in curated trip plans.",
+    "bestVisitTime": "June to September",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "karnataka-coorg-talacauvery",
+    "name": "Talacauvery",
+    "state": "Karnataka",
+    "district": "Coorg",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Coorg, Karnataka featured in curated trip plans.",
+    "bestVisitTime": "June to September",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "gujarat-rann-of-kutch-white-rann",
+    "name": "White Rann",
+    "state": "Gujarat",
+    "district": "Rann of Kutch",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Rann of Kutch, Gujarat featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "gujarat-rann-of-kutch-prag-mahal",
+    "name": "Prag Mahal",
+    "state": "Gujarat",
+    "district": "Rann of Kutch",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Rann of Kutch, Gujarat featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "gujarat-rann-of-kutch-mandvi-beach",
+    "name": "Mandvi Beach",
+    "state": "Gujarat",
+    "district": "Rann of Kutch",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Rann of Kutch, Gujarat featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "gujarat-rann-of-kutch-kalo-dungar",
+    "name": "Kalo Dungar",
+    "state": "Gujarat",
+    "district": "Rann of Kutch",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Rann of Kutch, Gujarat featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "gujarat-rann-of-kutch-hodka-village",
+    "name": "Hodka Village",
+    "state": "Gujarat",
+    "district": "Rann of Kutch",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Rann of Kutch, Gujarat featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "andaman-port-blair-radhanagar-beach",
+    "name": "Radhanagar Beach",
+    "state": "Andaman",
+    "district": "Port Blair",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Port Blair, Andaman featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "andaman-port-blair-cellular-jail",
+    "name": "Cellular Jail",
+    "state": "Andaman",
+    "district": "Port Blair",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Port Blair, Andaman featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "andaman-port-blair-elephant-beach",
+    "name": "Elephant Beach",
+    "state": "Andaman",
+    "district": "Port Blair",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Port Blair, Andaman featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "andaman-port-blair-neil-island",
+    "name": "Neil Island",
+    "state": "Andaman",
+    "district": "Port Blair",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Port Blair, Andaman featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "andaman-port-blair-ross-island",
+    "name": "Ross Island",
+    "state": "Andaman",
+    "district": "Port Blair",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Port Blair, Andaman featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "meghalaya-shillong-living-root-bridge",
+    "name": "Living Root Bridge",
+    "state": "Meghalaya",
+    "district": "Shillong",
+    "category": "Adventure",
+    "interests": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "Popular place in Shillong, Meghalaya featured in curated trip plans.",
+    "bestVisitTime": "June to September",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "meghalaya-shillong-nohkalikai-falls",
+    "name": "Nohkalikai Falls",
+    "state": "Meghalaya",
+    "district": "Shillong",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Shillong, Meghalaya featured in curated trip plans.",
+    "bestVisitTime": "June to September",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "meghalaya-shillong-umngot-river-dawki",
+    "name": "Umngot River, Dawki",
+    "state": "Meghalaya",
+    "district": "Shillong",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Shillong, Meghalaya featured in curated trip plans.",
+    "bestVisitTime": "June to September",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "meghalaya-shillong-mawlynnong-village",
+    "name": "Mawlynnong Village",
+    "state": "Meghalaya",
+    "district": "Shillong",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Shillong, Meghalaya featured in curated trip plans.",
+    "bestVisitTime": "June to September",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "meghalaya-shillong-ward-s-lake",
+    "name": "Ward's Lake",
+    "state": "Meghalaya",
+    "district": "Shillong",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Shillong, Meghalaya featured in curated trip plans.",
+    "bestVisitTime": "June to September",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "rajasthan-jaisalmer-sam-sand-dunes",
+    "name": "Sam Sand Dunes",
+    "state": "Rajasthan",
+    "district": "Jaisalmer",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Jaisalmer, Rajasthan featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "rajasthan-jaisalmer-patwon-ki-haveli",
+    "name": "Patwon ki Haveli",
+    "state": "Rajasthan",
+    "district": "Jaisalmer",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Jaisalmer, Rajasthan featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "rajasthan-jaisalmer-gadisar-lake",
+    "name": "Gadisar Lake",
+    "state": "Rajasthan",
+    "district": "Jaisalmer",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Jaisalmer, Rajasthan featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "rajasthan-jaisalmer-kuldhara-village",
+    "name": "Kuldhara Village",
+    "state": "Rajasthan",
+    "district": "Jaisalmer",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Jaisalmer, Rajasthan featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "west-bengal-darjeeling-tiger-hill",
+    "name": "Tiger Hill",
+    "state": "West Bengal",
+    "district": "Darjeeling",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Darjeeling, West Bengal featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "west-bengal-darjeeling-batasia-loop",
+    "name": "Batasia Loop",
+    "state": "West Bengal",
+    "district": "Darjeeling",
+    "category": "Heritage",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Darjeeling, West Bengal featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "west-bengal-darjeeling-happy-valley-tea",
+    "name": "Happy Valley Tea",
+    "state": "West Bengal",
+    "district": "Darjeeling",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Darjeeling, West Bengal featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "west-bengal-darjeeling-peace-pagoda",
+    "name": "Peace Pagoda",
+    "state": "West Bengal",
+    "district": "Darjeeling",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Darjeeling, West Bengal featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "west-bengal-darjeeling-rock-garden",
+    "name": "Rock Garden",
+    "state": "West Bengal",
+    "district": "Darjeeling",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Darjeeling, West Bengal featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "maharashtra-mumbai-gateway-of-india",
+    "name": "Gateway of India",
+    "state": "Maharashtra",
+    "district": "Mumbai",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Mumbai, Maharashtra featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "maharashtra-mumbai-elephanta-caves",
+    "name": "Elephanta Caves",
+    "state": "Maharashtra",
+    "district": "Mumbai",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Mumbai, Maharashtra featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "maharashtra-mumbai-dharavi",
+    "name": "Dharavi",
+    "state": "Maharashtra",
+    "district": "Mumbai",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Mumbai, Maharashtra featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "maharashtra-mumbai-marine-drive",
+    "name": "Marine Drive",
+    "state": "Maharashtra",
+    "district": "Mumbai",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Mumbai, Maharashtra featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "maharashtra-mumbai-bandra-bandstand",
+    "name": "Bandra Bandstand",
+    "state": "Maharashtra",
+    "district": "Mumbai",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Mumbai, Maharashtra featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "ladakh-leh-pangong-lake",
+    "name": "Pangong Lake",
+    "state": "Ladakh",
+    "district": "Leh",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Leh, Ladakh featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "ladakh-leh-khardung-la-pass",
+    "name": "Khardung La Pass",
+    "state": "Ladakh",
+    "district": "Leh",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Leh, Ladakh featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "ladakh-leh-nubra-valley",
+    "name": "Nubra Valley",
+    "state": "Ladakh",
+    "district": "Leh",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Leh, Ladakh featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "ladakh-leh-hemis-monastery",
+    "name": "Hemis Monastery",
+    "state": "Ladakh",
+    "district": "Leh",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Popular place in Leh, Ladakh featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "ladakh-leh-magnetic-hill",
+    "name": "Magnetic Hill",
+    "state": "Ladakh",
+    "district": "Leh",
+    "category": "Nature",
+    "interests": [
+      "Nature",
+      "Adventure"
+    ],
+    "description": "Popular place in Leh, Ladakh featured in curated trip plans.",
+    "bestVisitTime": "March to June",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "uttar-pradesh-varanasi-dashashwamedh-ghat",
+    "name": "Dashashwamedh Ghat",
+    "state": "Uttar Pradesh",
+    "district": "Varanasi",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Popular place in Varanasi, Uttar Pradesh featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "uttar-pradesh-varanasi-manikarnika-ghat",
+    "name": "Manikarnika Ghat",
+    "state": "Uttar Pradesh",
+    "district": "Varanasi",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Popular place in Varanasi, Uttar Pradesh featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "uttar-pradesh-varanasi-kashi-vishwanath",
+    "name": "Kashi Vishwanath",
+    "state": "Uttar Pradesh",
+    "district": "Varanasi",
+    "category": "Fun & Entertainment",
+    "interests": [
+      "Fun & Entertainment"
+    ],
+    "description": "Popular place in Varanasi, Uttar Pradesh featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  },
+  {
+    "id": "uttar-pradesh-varanasi-assi-ghat",
+    "name": "Assi Ghat",
+    "state": "Uttar Pradesh",
+    "district": "Varanasi",
+    "category": "Spiritual",
+    "interests": [
+      "Spiritual"
+    ],
+    "description": "Popular place in Varanasi, Uttar Pradesh featured in curated trip plans.",
+    "bestVisitTime": "October to March",
+    "popularityScore": 80,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600",
+    "timings": "Open all day",
+    "entryFee": "Varies"
+  }
+]

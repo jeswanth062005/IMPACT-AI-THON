@@ -1,0 +1,653 @@
+[
+    {
+        "id": "andhra-pradesh",
+        "name": "Andhra Pradesh",
+        "region": "South",
+        "capital": "Amaravati",
+        "districts": [
+            "Visakhapatnam",
+            "Vijayawada",
+            "Guntur",
+            "Tirupati",
+            "Kakinada",
+            "Nellore",
+            "Kurnool",
+            "Anantapur",
+            "Kadapa",
+            "Eluru",
+            "Rajamahendravaram",
+            "Srikakulam",
+            "Vizianagaram",
+            "Ongole",
+            "Chittoor"
+        ]
+    },
+    {
+        "id": "arunachal-pradesh",
+        "name": "Arunachal Pradesh",
+        "region": "North-East",
+        "capital": "Itanagar",
+        "districts": [
+            "Itanagar",
+            "Pasighat",
+            "Bomdila",
+            "Ziro",
+            "Tawang",
+            "Along",
+            "Naharlagun",
+            "Tezu",
+            "Daporijo",
+            "Changlang"
+        ]
+    },
+    {
+        "id": "assam",
+        "name": "Assam",
+        "region": "North-East",
+        "capital": "Dispur",
+        "districts": [
+            "Guwahati",
+            "Jorhat",
+            "Dibrugarh",
+            "Silchar",
+            "Tezpur",
+            "Nagaon",
+            "Karimganj",
+            "Barpeta",
+            "Golaghat",
+            "Sibsagar",
+            "Dhemaji",
+            "Lakhimpur",
+            "Bongaigaon"
+        ]
+    },
+    {
+        "id": "bihar",
+        "name": "Bihar",
+        "region": "East",
+        "capital": "Patna",
+        "districts": [
+            "Patna",
+            "Gaya",
+            "Bodh Gaya",
+            "Muzaffarpur",
+            "Bhagalpur",
+            "Nalanda",
+            "Vaishali",
+            "Saran",
+            "Darbhanga",
+            "Purnia",
+            "Arrah",
+            "Begusarai",
+            "Sitamarhi",
+            "Siwan",
+            "Sasaram"
+        ]
+    },
+    {
+        "id": "chhattisgarh",
+        "name": "Chhattisgarh",
+        "region": "Central",
+        "capital": "Raipur",
+        "districts": [
+            "Raipur",
+            "Bilaspur",
+            "Durg",
+            "Korba",
+            "Jagdalpur",
+            "Raigarh",
+            "Ambikapur",
+            "Dhamtari",
+            "Rajnandgaon",
+            "Kanker"
+        ]
+    },
+    {
+        "id": "goa",
+        "name": "Goa",
+        "region": "West",
+        "capital": "Panaji",
+        "districts": [
+            "North Goa",
+            "South Goa"
+        ]
+    },
+    {
+        "id": "gujarat",
+        "name": "Gujarat",
+        "region": "West",
+        "capital": "Gandhinagar",
+        "districts": [
+            "Ahmedabad",
+            "Surat",
+            "Vadodara",
+            "Rajkot",
+            "Bhavnagar",
+            "Jamnagar",
+            "Gandhinagar",
+            "Junagadh",
+            "Kutch",
+            "Anand",
+            "Navsari",
+            "Porbandar",
+            "Dwarka",
+            "Somnath",
+            "Gir Somnath"
+        ]
+    },
+    {
+        "id": "haryana",
+        "name": "Haryana",
+        "region": "North",
+        "capital": "Chandigarh",
+        "districts": [
+            "Gurugram",
+            "Faridabad",
+            "Ambala",
+            "Hisar",
+            "Rohtak",
+            "Panipat",
+            "Karnal",
+            "Sonipat",
+            "Yamunanagar",
+            "Kurukshetra",
+            "Panchkula"
+        ]
+    },
+    {
+        "id": "himachal-pradesh",
+        "name": "Himachal Pradesh",
+        "region": "North",
+        "capital": "Shimla",
+        "districts": [
+            "Shimla",
+            "Manali",
+            "Dharamshala",
+            "Kullu",
+            "Mandi",
+            "Kangra",
+            "Solan",
+            "Bilaspur",
+            "Hamirpur",
+            "Una",
+            "Chamba",
+            "Kinnaur",
+            "Lahaul and Spiti"
+        ]
+    },
+    {
+        "id": "jharkhand",
+        "name": "Jharkhand",
+        "region": "East",
+        "capital": "Ranchi",
+        "districts": [
+            "Ranchi",
+            "Jamshedpur",
+            "Dhanbad",
+            "Bokaro",
+            "Deoghar",
+            "Hazaribagh",
+            "Giridih",
+            "Dumka",
+            "Phusro",
+            "Chatra"
+        ]
+    },
+    {
+        "id": "karnataka",
+        "name": "Karnataka",
+        "region": "South",
+        "capital": "Bengaluru",
+        "districts": [
+            "Bengaluru",
+            "Mysuru",
+            "Mangaluru",
+            "Hubballi",
+            "Belagavi",
+            "Kalaburagi",
+            "Ballari",
+            "Vijayapura",
+            "Shivamogga",
+            "Tumkur",
+            "Hassan",
+            "Chikkamagaluru",
+            "Kodagu",
+            "Udupi",
+            "Dharwad"
+        ]
+    },
+    {
+        "id": "kerala",
+        "name": "Kerala",
+        "region": "South",
+        "capital": "Thiruvananthapuram",
+        "districts": [
+            "Thiruvananthapuram",
+            "Kochi",
+            "Kozhikode",
+            "Thrissur",
+            "Kollam",
+            "Alappuzha",
+            "Palakkad",
+            "Malappuram",
+            "Kannur",
+            "Idukki",
+            "Munnar",
+            "Wayanad",
+            "Pathanamthitta",
+            "Kottayam"
+        ]
+    },
+    {
+        "id": "madhya-pradesh",
+        "name": "Madhya Pradesh",
+        "region": "Central",
+        "capital": "Bhopal",
+        "districts": [
+            "Bhopal",
+            "Indore",
+            "Gwalior",
+            "Jabalpur",
+            "Ujjain",
+            "Sagar",
+            "Rewa",
+            "Satna",
+            "Ratlam",
+            "Dewas",
+            "Khajuraho",
+            "Orchha",
+            "Pachmarhi",
+            "Panna",
+            "Kanha"
+        ]
+    },
+    {
+        "id": "maharashtra",
+        "name": "Maharashtra",
+        "region": "West",
+        "capital": "Mumbai",
+        "districts": [
+            "Mumbai",
+            "Pune",
+            "Nagpur",
+            "Nashik",
+            "Aurangabad",
+            "Solapur",
+            "Amravati",
+            "Kolhapur",
+            "Thane",
+            "Lonavala",
+            "Mahabaleshwar",
+            "Alibaug",
+            "Sindhudurg",
+            "Ratnagiri",
+            "Shirdi"
+        ]
+    },
+    {
+        "id": "manipur",
+        "name": "Manipur",
+        "region": "North-East",
+        "capital": "Imphal",
+        "districts": [
+            "Imphal",
+            "Ukhrul",
+            "Churachandpur",
+            "Bishnupur",
+            "Thoubal",
+            "Senapati",
+            "Tamenglong"
+        ]
+    },
+    {
+        "id": "meghalaya",
+        "name": "Meghalaya",
+        "region": "North-East",
+        "capital": "Shillong",
+        "districts": [
+            "Shillong",
+            "Cherrapunji",
+            "Jowai",
+            "Tura",
+            "Nongpoh",
+            "Williamnagar",
+            "Baghmara"
+        ]
+    },
+    {
+        "id": "mizoram",
+        "name": "Mizoram",
+        "region": "North-East",
+        "capital": "Aizawl",
+        "districts": [
+            "Aizawl",
+            "Lunglei",
+            "Champhai",
+            "Kolasib",
+            "Serchhip",
+            "Lawngtlai",
+            "Mamit"
+        ]
+    },
+    {
+        "id": "nagaland",
+        "name": "Nagaland",
+        "region": "North-East",
+        "capital": "Kohima",
+        "districts": [
+            "Kohima",
+            "Dimapur",
+            "Mokokchung",
+            "Tuensang",
+            "Wokha",
+            "Zunheboto",
+            "Phek",
+            "Mon",
+            "Kiphire",
+            "Longleng"
+        ]
+    },
+    {
+        "id": "odisha",
+        "name": "Odisha",
+        "region": "East",
+        "capital": "Bhubaneswar",
+        "districts": [
+            "Bhubaneswar",
+            "Puri",
+            "Cuttack",
+            "Rourkela",
+            "Berhampur",
+            "Sambalpur",
+            "Konark",
+            "Chilika",
+            "Baripada",
+            "Balasore",
+            "Koraput",
+            "Rayagada"
+        ]
+    },
+    {
+        "id": "punjab",
+        "name": "Punjab",
+        "region": "North",
+        "capital": "Chandigarh",
+        "districts": [
+            "Amritsar",
+            "Ludhiana",
+            "Patiala",
+            "Jalandhar",
+            "Bathinda",
+            "Mohali",
+            "Gurdaspur",
+            "Hoshiarpur",
+            "Firozpur",
+            "Faridkot",
+            "Sangrur",
+            "Ropar"
+        ]
+    },
+    {
+        "id": "rajasthan",
+        "name": "Rajasthan",
+        "region": "North",
+        "capital": "Jaipur",
+        "districts": [
+            "Jaipur",
+            "Jodhpur",
+            "Udaipur",
+            "Jaisalmer",
+            "Bikaner",
+            "Ajmer",
+            "Kota",
+            "Pushkar",
+            "Alwar",
+            "Bharatpur",
+            "Chittorgarh",
+            "Sawai Madhopur",
+            "Mount Abu",
+            "Sikar",
+            "Nagaur"
+        ]
+    },
+    {
+        "id": "sikkim",
+        "name": "Sikkim",
+        "region": "North-East",
+        "capital": "Gangtok",
+        "districts": [
+            "Gangtok",
+            "Namchi",
+            "Gyalshing",
+            "Mangan",
+            "Pelling",
+            "Ravangla",
+            "Lachung",
+            "Yuksom"
+        ]
+    },
+    {
+        "id": "tamil-nadu",
+        "name": "Tamil Nadu",
+        "region": "South",
+        "capital": "Chennai",
+        "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Madurai",
+            "Tiruchirappalli",
+            "Salem",
+            "Tirunelveli",
+            "Vellore",
+            "Thanjavur",
+            "Ooty",
+            "Kodaikanal",
+            "Kanyakumari",
+            "Rameswaram",
+            "Mahabalipuram",
+            "Chidambaram"
+        ]
+    },
+    {
+        "id": "telangana",
+        "name": "Telangana",
+        "region": "South",
+        "capital": "Hyderabad",
+        "districts": [
+            "Hyderabad",
+            "Warangal",
+            "Nizamabad",
+            "Karimnagar",
+            "Khammam",
+            "Nalgonda",
+            "Mahbubnagar",
+            "Adilabad",
+            "Medak",
+            "Rangareddy"
+        ]
+    },
+    {
+        "id": "tripura",
+        "name": "Tripura",
+        "region": "North-East",
+        "capital": "Agartala",
+        "districts": [
+            "Agartala",
+            "Udaipur",
+            "Dharmanagar",
+            "Kailashahar",
+            "Ambassa",
+            "Bishramganj"
+        ]
+    },
+    {
+        "id": "uttar-pradesh",
+        "name": "Uttar Pradesh",
+        "region": "North",
+        "capital": "Lucknow",
+        "districts": [
+            "Lucknow",
+            "Agra",
+            "Varanasi",
+            "Prayagraj",
+            "Mathura",
+            "Kanpur",
+            "Vrindavan",
+            "Ayodhya",
+            "Noida",
+            "Ghaziabad",
+            "Aligarh",
+            "Bareilly",
+            "Meerut",
+            "Gorakhpur",
+            "Jhansi"
+        ]
+    },
+    {
+        "id": "uttarakhand",
+        "name": "Uttarakhand",
+        "region": "North",
+        "capital": "Dehradun",
+        "districts": [
+            "Dehradun",
+            "Haridwar",
+            "Rishikesh",
+            "Nainital",
+            "Mussoorie",
+            "Auli",
+            "Jim Corbett",
+            "Kedarnath",
+            "Badrinath",
+            "Gangotri",
+            "Yamunotri",
+            "Almora",
+            "Chakrata",
+            "Lansdowne"
+        ]
+    },
+    {
+        "id": "west-bengal",
+        "name": "West Bengal",
+        "region": "East",
+        "capital": "Kolkata",
+        "districts": [
+            "Kolkata",
+            "Darjeeling",
+            "Siliguri",
+            "Howrah",
+            "Durgapur",
+            "Asansol",
+            "Haldia",
+            "Murshidabad",
+            "Malda",
+            "Bardhaman",
+            "Bankura",
+            "Jalpaiguri",
+            "Cooch Behar",
+            "Sundarbans"
+        ]
+    },
+    {
+        "id": "delhi",
+        "name": "Delhi",
+        "region": "North",
+        "capital": "New Delhi",
+        "districts": [
+            "New Delhi",
+            "Old Delhi",
+            "Dwarka",
+            "Rohini",
+            "Saket",
+            "Connaught Place",
+            "Chandni Chowk",
+            "Lajpat Nagar",
+            "Nehru Place",
+            "Karol Bagh"
+        ]
+    },
+    {
+        "id": "jammu-kashmir",
+        "name": "Jammu & Kashmir",
+        "region": "North",
+        "capital": "Srinagar",
+        "districts": [
+            "Srinagar",
+            "Jammu",
+            "Gulmarg",
+            "Pahalgam",
+            "Sonmarg",
+            "Anantnag",
+            "Baramulla",
+            "Kupwara",
+            "Doda",
+            "Kathua"
+        ]
+    },
+    {
+        "id": "ladakh",
+        "name": "Ladakh",
+        "region": "North",
+        "capital": "Leh",
+        "districts": [
+            "Leh",
+            "Kargil",
+            "Nubra",
+            "Zanskar",
+            "Pangong",
+            "Tso Moriri",
+            "Hanle"
+        ]
+    },
+    {
+        "id": "andaman-and-nicobar-islands",
+        "name": "Andaman and Nicobar Islands",
+        "region": "South",
+        "capital": "Port Blair",
+        "districts": [
+            "Nicobar",
+            "North and Middle Andaman",
+            "South Andaman"
+        ]
+    },
+    {
+        "id": "chandigarh",
+        "name": "Chandigarh",
+        "region": "North",
+        "capital": "Chandigarh",
+        "districts": [
+            "Chandigarh"
+        ]
+    },
+    {
+        "id": "dadra-and-nagar-haveli-and-daman-and-diu",
+        "name": "Dadra and Nagar Haveli and Daman and Diu",
+        "region": "West",
+        "capital": "Daman",
+        "districts": [
+            "Dadra and Nagar Haveli",
+            "Daman",
+            "Diu"
+        ]
+    },
+    {
+        "id": "lakshadweep",
+        "name": "Lakshadweep",
+        "region": "South",
+        "capital": "Kavaratti",
+        "districts": [
+            "Lakshadweep"
+        ]
+    },
+    {
+        "id": "puducherry",
+        "name": "Puducherry",
+        "region": "South",
+        "capital": "Puducherry",
+        "districts": [
+            "Puducherry",
+            "Karaikal",
+            "Mahe",
+            "Yanam"
+        ]
+    }
+]
